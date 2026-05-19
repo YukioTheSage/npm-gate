@@ -28,6 +28,17 @@ npm-gate ci --release-audit --json
 npm-gate emergency --json
 ```
 
+## Documentation
+
+- [Architecture](docs/architecture.md): system flow, source layout, and documentation map.
+- [Code Reference](docs/code-reference.md): source file and function-level implementation map.
+- [Feature Reference](docs/feature-reference.md): feature-by-feature behavior, implementation, and tests.
+- [Testing Reference](docs/testing-reference.md): unit and integration coverage map.
+- [Policy](docs/policy.md): defaults, modes, direct-source policy, and signal behavior.
+- [CI Usage](docs/ci-usage.md): production gate usage and workflow hardening.
+- [Incident Response](docs/incident-response.md): emergency denylist, signed feeds, evidence, and cleanup.
+- [Threat Model](docs/threat-model.md): addressed threats and limitations.
+
 ## CLI Examples
 
 ```sh
@@ -92,14 +103,19 @@ Direct remote tarball URLs are inspected only when they belong to the configured
 
 ## CI Usage
 
-Set `NPM_GATE_MODE=ci` and run `npm-gate scan --production` or `npm-gate ci`. The `ci` command forces the production profile, strict failure semantics, direct registry tarball inspection, lockfile checks, and GitHub workflow checks. For release and incident-response jobs, use `npm-gate ci --release-audit`; it enables production policy, strict exit behavior, direct tarball inspection, transitive dependency inspection, and deep tarball inspection for transitive packages. `--deep-tarballs` remains available when you only need the lower-level switch.
+Set `NPM_GATE_MODE=ci` and run `npm-gate scan --production` or `npm-gate ci`. The `ci` command forces the production profile, strict failure semantics, direct registry tarball inspection, lockfile checks, and GitHub workflow checks. For release and incident-response jobs, use `npm-gate ci --release-audit`; it is the full-defense release gate and enables production policy, strict exit behavior, direct tarball inspection, transitive dependency inspection, and deep tarball inspection for transitive packages. The release gate is non-executing: it inspects metadata, lockfiles, workflows, source rules, and tarball bytes without running package code or delegating to a package manager. `--deep-tarballs` remains available when you only need the lower-level switch.
+
+Release audit has a built-in total execution budget so CI jobs fail with a structured npm-gate report instead of hanging until the outer CI timeout. `ci --release-audit` defaults to `300000` ms. Override it with `--audit-timeout-ms <ms>` or `NPM_GATE_AUDIT_TIMEOUT_MS=<ms>`; normal `ci` has no total budget unless one is provided. When the budget expires, JSON and SARIF output contain a non-overridable block finding with `id: "release-audit-timeout"` and evidence for `timeoutMs`, `elapsedMs`, the current stage, and the package/version when known. Add `--progress` to write concise stage events to stderr only, which keeps JSON and SARIF stdout machine-readable.
+
+When `.npm-gate/release-baseline.json` exists, `ci --release-audit` auto-loads it as a reviewed artifact baseline. Baseline entries suppress only exact package artifact findings whose package, version, finding ID, tarball SHA-256, and matched signal set still match. Timeout, known-malicious, required intelligence, integrity mismatch, uninspectable artifact, lockfile, workflow, environment, project-source, and source-verification blockers are never baselined.
 
 ```yaml
 - run: pnpm install --ignore-scripts --frozen-lockfile
 - run: pnpm build
-- run: node dist/index.js ci --release-audit --json
+- run: node dist/index.js ci --release-audit --json --progress
   env:
     NPM_GATE_MODE: ci
+    NPM_GATE_AUDIT_TIMEOUT_MS: "300000"
 ```
 
 For one-off CI usage before adding `npm-gate` as a project dependency, pin an approved
@@ -192,17 +208,17 @@ Provenance and trusted publishing are publish-path signals only. They never supp
 
 Cryptographic registry signature verification is opt-in. When `verifyRegistrySignatures` or `requireCryptographicSignatureVerification` is enabled, npm-gate uses the configured verifier; the default verifier runs `npm audit signatures --json` and caches the result for the project directory. Required verification failures are high-severity provenance-risk findings.
 
-Signed incident feeds are also opt-in. A signed feed is verified before its advisory records are trusted. If `signed-feed` is listed in `requiredIntelligenceSources`, missing files, invalid keys, schema errors, and signature failures fail closed as unavailable intelligence.
+Signed incident feeds are also opt-in. A signed feed is verified before its advisory records are trusted. Optional feeds may use the original `{ "payload": { "packages": [...] }, "signature": "..." }` shape. If `signed-feed` is listed in `requiredIntelligenceSources`, every configured feed must also include `payload.feedId`, `payload.issuedAt`, and `payload.expiresAt`; missing, invalid, future-issued, expired, or unverifiable feeds fail closed as unavailable intelligence.
 
 When registry tarball inspection is enabled, npm-gate compares the current tarball with the nearest previous version when registry metadata provides a previous tarball. This detects binary additions, suspicious file additions, package size and file-count spikes, and manifest-only changes that do not appear in source metadata. If a previous tarball URL exists but cannot be inspected, npm-gate reports a manual-review artifact-diff signal.
 
-Optional source verification can check configured GitHub repository tags and commits for selected packages. When a source ref is configured, npm-gate also compares the published package manifest with the configured source `package.json` path, defaulting to `package.json`. It is disabled by default and only runs for configured `sourceVerification.rules`. Required source verification failures block under strict and emergency policy.
+Optional source verification can check configured GitHub repository tags and commits for selected packages. When a source ref is configured, npm-gate also compares the published package manifest with the configured source `package.json` path, defaulting to `package.json`. If tarball inspection produced a `package/package.json`, that inspected tarball manifest is used for the comparison; registry metadata is only the fallback. It is disabled by default and only runs for configured `sourceVerification.rules`. Required source verification failures block under strict and emergency policy.
 
 Project source files are also scanned for CDN `@latest` script references and external browser scripts without Subresource Integrity. This catches script-tag consumption that bypasses package-manager installation gates.
 
 ## Lifecycle Script Allowlist
 
-Package-name allowlists do not authorize lifecycle execution. To approve an install-time script, add `.npm-gate/script-allowlist.json` with an `allowlist`, `entries`, or `scripts` array containing an exact package, exact version, script name, SHA-256 of the exact command, non-empty justification, optional expiry, and registry integrity when available:
+Package-name allowlists do not authorize lifecycle execution. To approve an install-time script, add `.npm-gate/script-allowlist.json` with an `allowlist`, `entries`, or `scripts` array containing an exact package, exact version, script name, SHA-256 of the exact command, non-empty justification, optional expiry, and registry integrity when available. Entries can also pin the inspected tarball SHA-256:
 
 ```json
 {
@@ -213,6 +229,7 @@ Package-name allowlists do not authorize lifecycle execution. To approve an inst
       "script": "install",
       "commandSha256": "0000000000000000000000000000000000000000000000000000000000000000",
       "integrity": "sha512-reviewed-integrity",
+      "tarballSha256": "1111111111111111111111111111111111111111111111111111111111111111",
       "expiresAt": "2026-06-30T00:00:00.000Z",
       "justification": "Reviewed native build bootstrap in SEC-42"
     }
@@ -220,7 +237,7 @@ Package-name allowlists do not authorize lifecycle execution. To approve an inst
 }
 ```
 
-If the script command, version, package, registry integrity, expiry, or justification changes, the entry no longer authorizes the script. This prevents broad package allowlists from becoming permanent install-time code execution bypasses.
+If the script command, version, package, registry integrity, pinned tarball hash, expiry, or justification changes, the entry no longer authorizes the script. This prevents broad package allowlists from becoming permanent install-time code execution bypasses.
 
 ## Report Example
 
@@ -247,11 +264,11 @@ If the script command, version, package, registry integrity, expiry, or justific
 }
 ```
 
-SARIF output keeps the existing rule/result shape and adds finding metadata such as decision, severity, risk category, policy mode, matched signals, dependency path, allowlist state, and kill-chain explanation under SARIF `properties`.
+SARIF output keeps the existing rule/result shape and adds finding metadata such as decision, severity, risk category, policy mode, matched signals, dependency path, allowlist state, tarball SHA-256, signed-feed freshness when present, and kill-chain explanation under SARIF `properties`.
 
 ## Limitations
 
-npm-gate uses deterministic static heuristics. It does not execute package code during analysis, does not perform live detonation, does not clone Git sources, does not fetch arbitrary remote tarball hosts, does not claim complete cryptographic provenance verification, and cannot catch all malicious code that activates only at runtime. Production policy inspects direct registry tarballs by default and keeps transitive dependency inspection bounded; `ci --release-audit` opts into exhaustive transitive tarball inspection for slower release and incident audits. Obfuscated runtime-only malware can still evade static rules. Provenance, signatures, legitimate maintainer identity, registry publish validity, signed incident feeds, and trusted publishing are treated as evidence, not as sufficient proof that a release pipeline was safe. Registry metadata, signatures, and provenance are reported as `unknown` or `unavailable` when the implemented registry path cannot verify them. Optional source verification uses GitHub metadata and configured source `package.json` files; optional OSV intelligence uses the OSV API when configured. `--sandbox-execute` reduces install exposure but does not enforce network allowlisting or OS-level containment.
+npm-gate uses deterministic static heuristics. It does not execute package code during analysis, does not perform live detonation, does not clone Git sources, does not fetch arbitrary remote tarball hosts, does not claim complete cryptographic provenance verification, and cannot catch all malicious code that activates only at runtime. Production policy inspects direct registry tarballs by default and keeps transitive dependency inspection bounded; `ci --release-audit` opts into exhaustive transitive tarball inspection for slower release and incident audits without running package code. Obfuscated runtime-only malware can still evade static rules. Provenance, signatures, legitimate maintainer identity, registry publish validity, signed incident feeds, and trusted publishing are treated as evidence, not as sufficient proof that a release pipeline was safe. Registry metadata, signatures, and provenance are reported as `unknown` or `unavailable` when the implemented registry path cannot verify them. Optional source verification uses GitHub metadata and configured source `package.json` files; optional OSV intelligence uses the OSV API when configured. `--sandbox-execute` reduces local install exposure by scrubbing common credential environment variables and adding `--ignore-scripts`, but it still delegates to a package manager and does not enforce network allowlisting or OS-level containment.
 
 ## Security Model
 

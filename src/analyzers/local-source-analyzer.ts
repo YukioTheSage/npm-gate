@@ -18,6 +18,7 @@ const MAX_MANIFEST_BYTES = 1024 * 1024;
 export interface LocalSourceAnalysis {
   candidate: PackageCandidate;
   signals: RiskSignal[];
+  tarballSha256?: string;
 }
 
 function stripLocalPrefix(spec: string): string {
@@ -270,6 +271,7 @@ async function analyzeLocalTarball(
     const manifestCandidate = adoptManifestIdentity(nextCandidate, manifest);
     return {
       candidate: manifestCandidate,
+      tarballSha256: inspection.sha256,
       signals: [
         ...inspection.signals,
         ...lifecycleSignals(manifest, manifest),
@@ -334,6 +336,7 @@ async function analyzeRemoteTarball(
     const manifestCandidate = adoptManifestIdentity(nextCandidate, manifest);
     return {
       candidate: manifestCandidate,
+      tarballSha256: inspection.sha256,
       signals: [
         ...inspection.signals,
         ...lifecycleSignals(manifest, manifest),

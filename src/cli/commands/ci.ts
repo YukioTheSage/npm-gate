@@ -3,6 +3,40 @@ import { scanProject } from '../../core/engine.js';
 import { exitCodeForFindings } from '../../core/decision.js';
 import { renderConsoleReport } from '../../reporting/console-reporter.js';
 import { createSarifReport } from '../../reporting/sarif-reporter.js';
+import type { ScanProgressEvent } from '../../core/types.js';
+
+const DEFAULT_RELEASE_AUDIT_TIMEOUT_MS = 300_000;
+
+function parseAuditTimeout(value: string | undefined): number | undefined {
+  if (value === undefined || value === '') return undefined;
+  if (!/^\d+$/.test(value)) {
+    throw new Error('audit-timeout-ms must be a positive integer');
+  }
+  const parsed = Number(value);
+  if (!Number.isSafeInteger(parsed) || parsed <= 0) {
+    throw new Error('audit-timeout-ms must be a positive integer');
+  }
+  return parsed;
+}
+
+function auditTimeoutMs(input: {
+  cliValue?: string;
+  envValue?: string;
+  releaseAudit?: boolean;
+}): number | undefined {
+  return (
+    parseAuditTimeout(input.cliValue) ??
+    parseAuditTimeout(input.envValue) ??
+    (input.releaseAudit ? DEFAULT_RELEASE_AUDIT_TIMEOUT_MS : undefined)
+  );
+}
+
+function renderProgress(event: ScanProgressEvent): string {
+  const target = event.packageName
+    ? `${event.packageName}${event.version ? `@${event.version}` : ''}`
+    : 'project';
+  return `[npm-gate] ${event.stage} ${target} ${event.elapsedMs}ms\n`;
+}
 
 export function registerCiCommand(program: Command): void {
   program
@@ -12,6 +46,8 @@ export function registerCiCommand(program: Command): void {
     .option('--sarif', 'print SARIF report')
     .option('--deep-tarballs', 'also inspect tarballs for transitive dependency closure')
     .option('--release-audit', 'run release and incident audit checks, including deep tarballs')
+    .option('--audit-timeout-ms <ms>', 'maximum total audit runtime in milliseconds')
+    .option('--progress', 'write scan progress events to stderr')
     .option('--previous-package-lock <path>', 'compare package-lock integrity against a baseline')
     .option('--previous-pnpm-lock <path>', 'compare pnpm-lock integrity against a baseline')
     .option('--previous-yarn-lock <path>', 'compare yarn.lock integrity against a baseline')
@@ -20,11 +56,18 @@ export function registerCiCommand(program: Command): void {
       sarif?: boolean;
       deepTarballs?: boolean;
       releaseAudit?: boolean;
+      auditTimeoutMs?: string;
+      progress?: boolean;
       previousPackageLock?: string;
       previousPnpmLock?: string;
       previousYarnLock?: string;
     }) => {
-      const env = { ...process.env, NPM_GATE_MODE: 'ci' };
+      const env: NodeJS.ProcessEnv = { ...process.env, NPM_GATE_MODE: 'ci' };
+      const timeoutMs = auditTimeoutMs({
+        cliValue: options.auditTimeoutMs,
+        envValue: env.NPM_GATE_AUDIT_TIMEOUT_MS,
+        releaseAudit: Boolean(options.releaseAudit)
+      });
       const report = await scanProject({
         cwd: process.cwd(),
         env,
@@ -33,6 +76,12 @@ export function registerCiCommand(program: Command): void {
         production: true,
         analyzeTarballs: true,
         deepTarballInspection: Boolean(options.deepTarballs || options.releaseAudit),
+        auditTimeoutMs: timeoutMs,
+        onProgress: options.progress
+          ? (event) => {
+              process.stderr.write(renderProgress(event));
+            }
+          : undefined,
         previousPackageLockPath: options.previousPackageLock,
         previousPnpmLockPath: options.previousPnpmLock,
         previousYarnLockPath: options.previousYarnLock

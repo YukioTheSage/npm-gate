@@ -31,6 +31,7 @@ export interface TarballInspection {
 export interface TarballInspectionOptions {
   fullTextScanning?: boolean;
   maxFullTextEntryBytes?: number;
+  signal?: AbortSignal;
 }
 
 export interface RegistryPackageTarballInspection extends TarballInspection {
@@ -139,19 +140,22 @@ export async function extractTarballSafely(path: string, destination: string): P
 
 async function extractManifestFromTarballFile(path: string): Promise<PackageManifest | undefined> {
   const destination = await mkdtemp(join(tmpdir(), 'npm-gate-registry-manifest-'));
-  const packageDir = join(destination, 'package');
-  let sawManifest = false;
+  let manifestEntryPath: string | undefined;
 
   try {
-    await mkdir(packageDir, { recursive: true });
+    await mkdir(destination, { recursive: true });
     await tar.x({
       file: path,
       cwd: destination,
       filter(entryPath) {
         assertSafeTarPath(entryPath);
         const normalized = entryPath.replace(/\\/g, '/').replace(/\/\.\//g, '/');
-        const isManifest = normalized === 'package/package.json';
-        if (isManifest) sawManifest = true;
+        const parts = normalized.split('/').filter(Boolean);
+        const isManifest =
+          normalized === 'package/package.json' ||
+          normalized === 'package.json' ||
+          (parts.length === 2 && parts[1] === 'package.json');
+        if (isManifest && !manifestEntryPath) manifestEntryPath = normalized;
         return isManifest;
       },
       onentry(entry) {
@@ -162,8 +166,8 @@ async function extractManifestFromTarballFile(path: string): Promise<PackageMani
       }
     });
 
-    if (!sawManifest) return undefined;
-    const manifestPath = join(packageDir, 'package.json');
+    if (!manifestEntryPath) return undefined;
+    const manifestPath = join(destination, ...manifestEntryPath.split('/'));
     const manifest = await readFile(manifestPath, 'utf8');
     if (Buffer.byteLength(manifest, 'utf8') > MAX_MANIFEST_BYTES) {
       throw new Error(`package.json exceeds ${MAX_MANIFEST_BYTES} byte manifest read limit`);
@@ -230,7 +234,10 @@ export async function inspectRegistryTarball(
   options: TarballInspectionOptions = {}
 ): Promise<TarballInspection | undefined> {
   if (!client.fetchTarball) return undefined;
-  const buffer = await client.fetchTarball(tarballUrl);
+  const buffer = await client.fetchTarball(tarballUrl, {
+    integrity: expectedIntegrity,
+    signal: options.signal
+  });
   const inspection = await inspectTarballBuffer(buffer, options);
   if (expectedIntegrity) {
     const integrity = verifySubresourceIntegrity(buffer, expectedIntegrity);
@@ -250,7 +257,10 @@ export async function inspectRegistryPackageTarball(
   options: TarballInspectionOptions = {}
 ): Promise<RegistryPackageTarballInspection | undefined> {
   if (!client.fetchTarball) return undefined;
-  const buffer = await client.fetchTarball(tarballUrl);
+  const buffer = await client.fetchTarball(tarballUrl, {
+    integrity: expectedIntegrity,
+    signal: options.signal
+  });
   const dir = await mkdtemp(join(tmpdir(), 'npm-gate-registry-package-'));
   const path = join(dir, 'package.tgz');
   try {

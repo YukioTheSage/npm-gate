@@ -91,10 +91,22 @@ function mustBlockSignal(
   if (policyMode === 'emergency' && signal.severity !== 'info') return true;
   const strictReleaseBlockSignals = new Set([
     'new-dependency-in-patch-release',
+    'previous-tarball-unavailable',
     'new-binary-file',
     'new-suspicious-file',
+    'suspicious-binary',
+    'suspicious-script-file',
+    'suspicious-package-size-increase',
+    'suspicious-package-file-count-increase',
+    'large-minified-javascript',
+    'large-javascript-payload',
     'obfuscated-code-pattern',
     'invisible-unicode-source',
+    'credential-harvesting-pattern',
+    'install-downloader-pattern',
+    'child-process-network-exfil',
+    'process-env-network-exfil',
+    'registry-tarball-uninspectable',
     'unsupported-remote-tarball',
     'remote-tarball-uninspectable',
     'remote-tarball-manifest-missing',
@@ -114,11 +126,13 @@ function mustBlockSignal(
     return true;
   }
   if (
-    (policyMode === 'strict' || policyMode === 'emergency') &&
+    isStrictReleaseGate(policy, mode, policyMode) &&
     [
       'source-tag-missing',
       'source-commit-missing',
       'source-tag-commit-mismatch',
+      'source-manifest-unavailable',
+      'source-manifest-mismatch',
       'source-verification-unavailable'
     ].includes(signal.id) &&
     signal.canOverride === false
@@ -190,6 +204,26 @@ function remediation(signals: RiskSignal[]): string[] {
   return values.length > 0
     ? [...new Set(values)]
     : ['No action required.', 'For warnings, review package metadata and pin known-good versions.'];
+}
+
+function evidenceString(value: unknown): string | undefined {
+  if (typeof value === 'string') return value;
+  if (value && typeof value === 'object' && 'value' in value) {
+    const nested = (value as { value?: unknown }).value;
+    return typeof nested === 'string' ? nested : undefined;
+  }
+  return undefined;
+}
+
+function tarballSha256(signals: RiskSignal[]): string | undefined {
+  for (const signal of signals) {
+    for (const evidence of signal.evidence ?? []) {
+      if (evidence.type !== 'sha256') continue;
+      const value = evidenceString(evidence.value);
+      if (value) return value;
+    }
+  }
+  return undefined;
 }
 
 function incidentResponseRemediation(decision: PackageFinding['decision']): string[] {
@@ -275,6 +309,7 @@ export function decidePackage(input: DecidePackageInput): PackageFinding {
     matchedSignals,
     evidenceSummary,
     recommendedFix,
+    tarballSha256: tarballSha256(effectiveSignals),
     policyMode,
     dependencyPath,
     killChain:

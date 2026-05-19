@@ -113,6 +113,9 @@ describe('intelligence sources', () => {
     );
     const { publicKey, privateKey } = generateKeyPairSync('ed25519');
     const payload = JSON.stringify({
+      feedId: 'incident-feed',
+      issuedAt: '2026-05-13T00:00:00.000Z',
+      expiresAt: '2026-05-20T00:00:00.000Z',
       packages: [
         {
           name: 'compromised-package',
@@ -152,6 +155,18 @@ describe('intelligence sources', () => {
           decision: 'block',
           reasons: expect.arrayContaining([
             'malicious advisory matched: Signed incident fixture'
+          ]),
+          evidence: expect.arrayContaining([
+            expect.objectContaining({
+              type: 'advisory',
+              value: expect.objectContaining({
+                source: expect.objectContaining({
+                  feedId: 'incident-feed',
+                  issuedAt: '2026-05-13T00:00:00.000Z',
+                  expiresAt: '2026-05-20T00:00:00.000Z'
+                })
+              })
+            })
           ])
         })
       ])
@@ -177,6 +192,53 @@ describe('intelligence sources', () => {
       registry,
       env: { NPM_GATE_MODE: 'ci' },
       now: new Date('2026-05-14T00:00:00.000Z')
+    });
+
+    expect(report.findings).toEqual(
+      expect.arrayContaining([
+        expect.objectContaining({
+          package: 'intelligence:signed-feed',
+          decision: 'block',
+          reasons: ['Required intelligence source is unavailable: signed-feed']
+        })
+      ])
+    );
+  });
+
+  test('required signed incident feed fails closed when freshness metadata is missing', async () => {
+    const cwd = await mkdtemp(join(tmpdir(), 'npm-gate-required-signed-freshness-'));
+    await writeFile(
+      join(cwd, 'package.json'),
+      JSON.stringify({ dependencies: { reviewed: '1.0.0' } })
+    );
+    const { publicKey, privateKey } = generateKeyPairSync('ed25519');
+    const payload = JSON.stringify({ packages: [] });
+    const feedPath = join(cwd, 'feed.json');
+    await writeFile(
+      feedPath,
+      JSON.stringify({
+        payload: JSON.parse(payload),
+        signature: sign(null, Buffer.from(payload), privateKey).toString('base64')
+      })
+    );
+    await writeFile(
+      join(cwd, 'npm-gate.config.json'),
+      JSON.stringify({
+        requiredIntelligenceSources: ['signed-feed'],
+        signedIncidentFeeds: [
+          {
+            path: feedPath,
+            publicKeyPem: publicKey.export({ type: 'spki', format: 'pem' }).toString()
+          }
+        ]
+      })
+    );
+
+    const report = await scanProject({
+      cwd,
+      registry,
+      env: { NPM_GATE_MODE: 'ci' },
+      now: new Date('2026-05-19T00:00:00.000Z')
     });
 
     expect(report.findings).toEqual(

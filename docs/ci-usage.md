@@ -10,14 +10,18 @@ NPM_GATE_MODE=ci npm-gate ci --release-audit --json
 NPM_GATE_MODE=ci npm-gate ci --previous-package-lock ../baseline/package-lock.json --json
 ```
 
-Default CI scans keep transitive analysis bounded for predictable runtime. Use `npm-gate ci --release-audit` for slower release or incident audits that should also fetch and inspect transitive dependency tarballs. The lower-level `--deep-tarballs` flag remains available for scripts that only need to opt into deep artifact inspection.
+Default CI scans keep transitive analysis bounded for predictable runtime. Use `npm-gate ci --release-audit` for slower release or incident audits that should also fetch and inspect transitive dependency tarballs. This release-audit path is non-executing: it does not run package lifecycle code and does not delegate to a package manager. The lower-level `--deep-tarballs` flag remains available for scripts that only need to opt into deep artifact inspection.
+
+Release audit defaults to a `300000` ms total budget. Override it with `--audit-timeout-ms <ms>` or `NPM_GATE_AUDIT_TIMEOUT_MS=<ms>`. Normal `ci` has no total budget unless the option or environment variable is set. On expiry, npm-gate emits a normal JSON or SARIF report, exits `1`, and includes a non-overridable `release-audit-timeout` block finding for `gate:release-audit`. Use `--progress` when CI logs should show the current stage; progress is written to stderr only and never pollutes JSON or SARIF stdout.
+
+`ci --release-audit` also auto-loads `.npm-gate/release-baseline.json` when present. Use it only for reviewed beta or release dependency snapshots. It suppresses unchanged package artifact findings by exact package, version, finding ID, tarball SHA-256, and matched signals; it does not suppress timeout, known-malicious, required evidence, integrity, uninspectable artifact, lockfile, workflow, environment, project-source, or source-verification blockers.
 
 In bootstrap CI, install dependencies with lifecycle scripts disabled before running the local gate binary. A script-enabled `npm install`, `npm ci`, `pnpm install`, or `yarn install` before the gate is unsafe because dependency lifecycle scripts may already have executed.
 
 ```sh
 pnpm install --ignore-scripts --frozen-lockfile
 pnpm build
-node dist/index.js ci --release-audit --json
+node dist/index.js ci --release-audit --json --progress
 ```
 
 If `npm-gate` is installed as a project dependency, use `pnpm exec npm-gate ci`.
@@ -25,6 +29,16 @@ For one-off CI usage, pin an approved version with
 `pnpm dlx npm-gate@<approved-version> ci --json`.
 
 The repository CI also runs `pnpm smoke:pack` after build. That smoke packs the CLI, installs the packed tarball into a temporary project, and verifies local plus configured-registry remote tarball scans without relying on live package fixtures.
+
+Before a beta release, run `pnpm release:beta:verify`. It runs typecheck, lint, tests, build, smoke pack, and the built `node dist/index.js ci --release-audit --json` gate in order. The release-audit JSON is written under a temporary `npm-gate-beta-release-*` directory so it is not committed by accident.
+
+To create a reviewed baseline from a clean release-audit JSON report:
+
+```sh
+npm-gate baseline create --from-report npm-gate-release-audit-report.json --reason BETA-2026-reviewed
+```
+
+By default entries expire after 30 days. Use `--expires-at <iso>`, `--expires-in-days <days>`, or `--output <path>` when the release process requires a different path or review window.
 
 `--previous-package-lock <path>` compares current `package-lock.json` integrity values against a baseline. `--previous-pnpm-lock <path>` and `--previous-yarn-lock <path>` provide the same integrity-change check for `pnpm-lock.yaml` and Yarn classic `yarn.lock`. The same baselines can be provided with `NPM_GATE_BASE_PACKAGE_LOCK`, `NPM_GATE_BASE_PNPM_LOCK`, and `NPM_GATE_BASE_YARN_LOCK`.
 
@@ -66,7 +80,21 @@ For centrally reviewed snapshots, configure signed incident feeds instead of cop
 }
 ```
 
-Each signed feed file contains `{ "payload": { "packages": [...] }, "signature": "base64" }`. The signature is verified over the canonical `JSON.stringify(payload)` bytes before any advisory is trusted. When `signed-feed` is required, missing files, invalid keys, schema errors, and signature failures block CI as unavailable intelligence.
+Optional signed feed files can keep the original `{ "payload": { "packages": [...] }, "signature": "base64" }` shape. The signature is verified over the canonical `JSON.stringify(payload)` bytes before any advisory is trusted. When `signed-feed` is required, every configured feed must include freshness metadata and be current:
+
+```json
+{
+  "payload": {
+    "feedId": "incident-feed",
+    "issuedAt": "2026-05-18T00:00:00.000Z",
+    "expiresAt": "2026-05-20T00:00:00.000Z",
+    "packages": []
+  },
+  "signature": "base64"
+}
+```
+
+Missing files, invalid keys, schema errors, signature failures, missing freshness metadata, future `issuedAt`, and expired `expiresAt` block CI as unavailable intelligence.
 
 Exit codes:
 
@@ -94,6 +122,6 @@ Strict exit semantics fail emitted workflow warnings and hard-block unsafe OIDC,
 
 Run dependency installation and npm-gate analysis with no npm tokens, no SSH agent, no cloud credentials, no browser profile or wallet access, no writable home directory where possible, and no broad network egress. npm-gate reports credential categories only and never prints secret values.
 
-For local recovery or review workflows that still need package-manager delegation, use `npm-gate install --sandbox-execute`. It removes common secret-bearing environment variables, uses a temporary home, and appends `--ignore-scripts`; it does not enforce network allowlisting or OS-level containment. CI release jobs should still prefer explicit `pnpm install --ignore-scripts --frozen-lockfile` bootstrap before `npm-gate ci --release-audit`.
+For local recovery or review workflows that still need package-manager delegation, use `npm-gate install --sandbox-execute`. It removes common npm auth variables, Git auth helpers, CI job tokens, cloud/session tokens, SSH agent variables, uses a temporary home, and appends `--ignore-scripts`; it does not enforce network allowlisting or OS-level containment. CI release jobs should still prefer explicit `pnpm install --ignore-scripts --frozen-lockfile` bootstrap before `npm-gate ci --release-audit`.
 
 See [../examples/ci-gate/github-actions.yml](../examples/ci-gate/github-actions.yml) for a GitHub Actions example.

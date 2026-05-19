@@ -3,6 +3,7 @@ import { scanProject } from '../../core/engine.js';
 import { exitCodeForFindings } from '../../core/decision.js';
 import { createEmergencyChecklist } from '../../analyzers/emergency-analyzer.js';
 import { renderConsoleReport } from '../../reporting/console-reporter.js';
+import { createSarifReport } from '../../reporting/sarif-reporter.js';
 
 function renderChecklist(): string {
   const checklist = createEmergencyChecklist();
@@ -20,7 +21,7 @@ export function registerEmergencyCommand(program: Command): void {
     .command('emergency')
     .description('Run emergency incident-response lockfile and dependency checks')
     .option('--json', 'print JSON report')
-    .option('--sarif', 'reserved for future SARIF emergency output')
+    .option('--sarif', 'print SARIF report')
     .action(async (options: { json?: boolean; sarif?: boolean }) => {
       const report = await scanProject({
         cwd: process.cwd(),
@@ -31,7 +32,9 @@ export function registerEmergencyCommand(program: Command): void {
         production: true
       });
 
-      if (options.json) {
+      if (options.sarif) {
+        process.stdout.write(`${JSON.stringify(createSarifReport(report), null, 2)}\n`);
+      } else if (options.json) {
         process.stdout.write(`${JSON.stringify(report, null, 2)}\n`);
       } else {
         process.stdout.write(renderConsoleReport(report));

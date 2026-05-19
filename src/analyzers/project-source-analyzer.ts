@@ -15,7 +15,11 @@ const ignoredPaths = [
   '**/.yarn/**',
   '**/.turbo/**',
   '**/.next/**',
-  '**/out/**'
+  '**/out/**',
+  'tests/**',
+  '**/__tests__/**',
+  '**/fixtures/**',
+  '**/__fixtures__/**'
 ];
 
 const scriptTagPattern = /<script\b(?=[^>]*\bsrc=["']https?:\/\/)[^>]*>/gi;

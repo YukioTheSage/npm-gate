@@ -45,4 +45,37 @@ describe('project source analyzer', () => {
 
     await expect(analyzeProjectRuntimeSources(cwd)).resolves.toEqual([]);
   });
+
+  test('ignores synthetic test and fixture source strings', async () => {
+    const cwd = await mkdtemp(join(tmpdir(), 'npm-gate-project-source-test-fixture-'));
+    await mkdir(join(cwd, 'tests', 'unit'), { recursive: true });
+    await mkdir(join(cwd, 'fixtures'), { recursive: true });
+    await mkdir(join(cwd, 'src'), { recursive: true });
+    await writeFile(
+      join(cwd, 'tests', 'unit', 'fixture.test.ts'),
+      '<script src="https://cdn.example/lib@latest/index.js"></script>'
+    );
+    await writeFile(
+      join(cwd, 'fixtures', 'fixture.html'),
+      '<script src="https://cdn.example/lib@latest/index.js"></script>'
+    );
+    await writeFile(
+      join(cwd, 'src', 'index.html'),
+      '<script src="https://cdn.example/lib@latest/index.js"></script>'
+    );
+
+    const signals = await analyzeProjectRuntimeSources(cwd);
+
+    expect(signals).toHaveLength(1);
+    expect(signals[0]).toEqual(
+      expect.objectContaining({
+        id: 'project-cdn-latest',
+        evidence: [
+          expect.objectContaining({
+            message: 'src/index.html'
+          })
+        ]
+      })
+    );
+  });
 });

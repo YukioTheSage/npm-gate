@@ -1,5 +1,11 @@
 import type { ScanReport } from '../core/types.js';
 
+interface SignedFeedFreshnessProperties {
+  feedId?: string;
+  issuedAt?: string;
+  expiresAt?: string;
+}
+
 function locationForFinding(finding: ScanReport['findings'][number]): object[] | undefined {
   const fileEvidence = finding.evidence.find(
     (evidence) =>
@@ -19,6 +25,51 @@ function locationForFinding(finding: ScanReport['findings'][number]): object[] |
       }
     }
   ];
+}
+
+function evidenceString(value: unknown): string | undefined {
+  if (typeof value === 'string') return value;
+  if (value && typeof value === 'object' && 'value' in value) {
+    const nested = (value as { value?: unknown }).value;
+    return typeof nested === 'string' ? nested : undefined;
+  }
+  return undefined;
+}
+
+function tarballSha256ForFinding(
+  finding: ScanReport['findings'][number]
+): string | undefined {
+  for (const evidence of finding.evidence) {
+    if (evidence.type !== 'sha256') continue;
+    const sha256 = evidenceString(evidence.value);
+    if (sha256) return sha256;
+  }
+  return undefined;
+}
+
+function signedFeedFreshnessForFinding(
+  finding: ScanReport['findings'][number]
+): SignedFeedFreshnessProperties | undefined {
+  for (const evidence of finding.evidence) {
+    if (!evidence.value || typeof evidence.value !== 'object') continue;
+    const value = evidence.value as SignedFeedFreshnessProperties;
+    if (value.feedId || value.issuedAt || value.expiresAt) {
+      return {
+        feedId: value.feedId,
+        issuedAt: value.issuedAt,
+        expiresAt: value.expiresAt
+      };
+    }
+    const source = (evidence.value as { source?: SignedFeedFreshnessProperties }).source;
+    if (source?.feedId || source?.issuedAt || source?.expiresAt) {
+      return {
+        feedId: source.feedId,
+        issuedAt: source.issuedAt,
+        expiresAt: source.expiresAt
+      };
+    }
+  }
+  return undefined;
 }
 
 export function createSarifReport(report: ScanReport): object {
@@ -69,6 +120,8 @@ export function createSarifReport(report: ScanReport): object {
               dependencyPath: finding.dependencyPath,
               allowlist: finding.allowlist,
               killChain: finding.killChain,
+              tarballSha256: finding.tarballSha256 ?? tarballSha256ForFinding(finding),
+              signedFeedFreshness: signedFeedFreshnessForFinding(finding),
               canOverride: finding.canOverride,
               suppressed: Boolean(finding.suppressed)
             }

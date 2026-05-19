@@ -34,6 +34,76 @@ describe('signed incident feed', () => {
     );
   });
 
+  test('required feeds reject missing, expired, and future freshness metadata', async () => {
+    const cwd = await mkdtemp(join(tmpdir(), 'npm-gate-signed-feed-freshness-'));
+    const { publicKey, privateKey } = generateKeyPairSync('ed25519');
+    const publicKeyPem = publicKey.export({ type: 'spki', format: 'pem' }).toString();
+
+    async function writeSignedFeed(name: string, payload: unknown): Promise<string> {
+      const serialized = JSON.stringify(payload);
+      const feedPath = join(cwd, `${name}.json`);
+      await writeFile(
+        feedPath,
+        JSON.stringify({
+          payload,
+          signature: sign(null, Buffer.from(serialized), privateKey).toString('base64')
+        })
+      );
+      return feedPath;
+    }
+
+    const validPayload = {
+      feedId: 'incident-feed',
+      issuedAt: '2026-05-18T00:00:00.000Z',
+      expiresAt: '2026-05-20T00:00:00.000Z',
+      packages: []
+    };
+    await expect(
+      loadSignedIncidentFeed(
+        { path: await writeSignedFeed('valid', validPayload), publicKeyPem },
+        { requireFreshness: true, now: new Date('2026-05-19T00:00:00.000Z') }
+      )
+    ).resolves.toMatchObject({
+      feedId: 'incident-feed',
+      issuedAt: '2026-05-18T00:00:00.000Z',
+      expiresAt: '2026-05-20T00:00:00.000Z',
+      packages: []
+    });
+
+    await expect(
+      loadSignedIncidentFeed(
+        { path: await writeSignedFeed('missing', { packages: [] }), publicKeyPem },
+        { requireFreshness: true, now: new Date('2026-05-19T00:00:00.000Z') }
+      )
+    ).rejects.toThrow(/freshness metadata/i);
+
+    await expect(
+      loadSignedIncidentFeed(
+        {
+          path: await writeSignedFeed('expired', {
+            ...validPayload,
+            expiresAt: '2026-05-18T23:59:59.000Z'
+          }),
+          publicKeyPem
+        },
+        { requireFreshness: true, now: new Date('2026-05-19T00:00:00.000Z') }
+      )
+    ).rejects.toThrow(/expired/i);
+
+    await expect(
+      loadSignedIncidentFeed(
+        {
+          path: await writeSignedFeed('future', {
+            ...validPayload,
+            issuedAt: '2026-05-20T00:00:00.000Z'
+          }),
+          publicKeyPem
+        },
+        { requireFreshness: true, now: new Date('2026-05-19T00:00:00.000Z') }
+      )
+    ).rejects.toThrow(/future/i);
+  });
+
   test('rejects feed payloads when signature verification fails', async () => {
     const cwd = await mkdtemp(join(tmpdir(), 'npm-gate-signed-feed-tampered-'));
     const { publicKey, privateKey } = generateKeyPairSync('ed25519');

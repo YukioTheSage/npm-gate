@@ -186,9 +186,19 @@ describe('policy engine', () => {
       'new-dependency-in-patch-release',
       'new-binary-file',
       'new-suspicious-file',
+      'previous-tarball-unavailable',
+      'suspicious-binary',
+      'suspicious-script-file',
+      'large-minified-javascript',
+      'large-javascript-payload',
       'obfuscated-code-pattern',
       'invisible-unicode-source',
+      'credential-harvesting-pattern',
+      'install-downloader-pattern',
+      'child-process-network-exfil',
+      'process-env-network-exfil',
       'unsupported-remote-tarball',
+      'registry-tarball-uninspectable',
       'remote-tarball-uninspectable',
       'remote-tarball-manifest-missing',
       'remote-tarball-manifest-invalid'
@@ -204,10 +214,12 @@ describe('policy engine', () => {
             score: signalId === 'new-binary-file' ? 60 : 35,
             severity: signalId === 'new-binary-file' ? 'high' : 'medium',
             message: signalId,
-            manualReview: signalId.startsWith('new-'),
+            manualReview:
+              signalId.startsWith('new-') || signalId === 'previous-tarball-unavailable',
             canOverride:
               !signalId.startsWith('remote-tarball') &&
-              signalId !== 'unsupported-remote-tarball'
+              signalId !== 'unsupported-remote-tarball' &&
+              signalId !== 'registry-tarball-uninspectable'
           }
         ]
       });
@@ -224,10 +236,12 @@ describe('policy engine', () => {
             score: signalId === 'new-binary-file' ? 60 : 35,
             severity: signalId === 'new-binary-file' ? 'high' : 'medium',
             message: signalId,
-            manualReview: signalId.startsWith('new-'),
+            manualReview:
+              signalId.startsWith('new-') || signalId === 'previous-tarball-unavailable',
             canOverride:
               !signalId.startsWith('remote-tarball') &&
-              signalId !== 'unsupported-remote-tarball'
+              signalId !== 'unsupported-remote-tarball' &&
+              signalId !== 'registry-tarball-uninspectable'
           }
         ]
       });

@@ -202,7 +202,8 @@ The default verifier runs `npm audit signatures --json` when verification is exp
 
 ```sh
 npm-gate ci --sarif > npm-gate.sarif
+npm-gate emergency --sarif > npm-gate-emergency.sarif
 npm-gate report --format sarif > npm-gate.sarif
 ```
 
-SARIF result properties include risk category, policy mode, matched signals, dependency path, allowlist state, and kill-chain context for CI systems that consume structured metadata.
+SARIF result properties include risk category, policy mode, matched signals, dependency path, tarball SHA-256 when available, signed-feed freshness when present, allowlist state, and kill-chain context for CI systems that consume structured metadata.

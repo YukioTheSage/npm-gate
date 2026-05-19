@@ -60,8 +60,12 @@ function reasonsForEntry(
   if (!entry.justification.trim()) reasons.push('missing justification');
   if (isExpired(entry.expiresAt, request.now ?? new Date())) reasons.push('entry expired');
   if (request.integrity && entry.integrity !== request.integrity) reasons.push('integrity mismatch');
-  if (request.tarballSha256 && entry.tarballSha256 !== request.tarballSha256) {
-    reasons.push('tarball hash mismatch');
+  if (entry.tarballSha256) {
+    if (!request.tarballSha256) {
+      reasons.push('tarball hash unavailable');
+    } else if (entry.tarballSha256 !== request.tarballSha256) {
+      reasons.push('tarball hash mismatch');
+    }
   }
   return reasons;
 }
@@ -159,11 +163,13 @@ export function applyScriptAllowlist(input: {
         value: {
           package: entry.package,
           version: entry.version,
-          script: entry.script,
-          justification: entry.justification,
-          expiresAt: entry.expiresAt
-        }
-      })),
+              script: entry.script,
+              justification: entry.justification,
+              integrity: entry.integrity,
+              tarballSha256: entry.tarballSha256,
+              expiresAt: entry.expiresAt
+            }
+          })),
       remediation: [],
       canOverride: true
     });

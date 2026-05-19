@@ -19,13 +19,35 @@ describe('SARIF reporter', () => {
           severity: 'high',
           score: 80,
           reasons: ['Lifecycle script detected: postinstall'],
-          evidence: [],
+          evidence: [
+            {
+              type: 'sha256',
+              message: 'Package tarball hash',
+              value: {
+                value: 'abc123',
+                dependencyPath: ['root@1.0.0', 'fixture@1.0.1']
+              }
+            },
+            {
+              type: 'advisory',
+              message: 'Signed feed advisory',
+              value: {
+                source: {
+                  type: 'signed-feed',
+                  feedId: 'incident-feed',
+                  issuedAt: '2026-05-14T00:00:00.000Z',
+                  expiresAt: '2026-05-20T00:00:00.000Z'
+                }
+              }
+            }
+          ],
           remediation: ['Remove the lifecycle script'],
           canOverride: false,
           riskCategory: 'lifecycle_script_risk',
           matchedSignals: ['lifecycle-script', 'new-lifecycle-script'],
           evidenceSummary: 'postinstall was added in a patch release',
           recommendedFix: 'Remove or narrowly allowlist the script',
+          tarballSha256: 'abc123',
           policyMode: 'strict',
           dependencyPath: ['root@1.0.0', 'fixture@1.0.1'],
           allowlist: { used: false, failures: ['script command hash mismatch'] },
@@ -50,6 +72,12 @@ describe('SARIF reporter', () => {
       dependencyPath: ['root@1.0.0', 'fixture@1.0.1'],
       allowlist: { used: false, failures: ['script command hash mismatch'] },
       killChain: 'Blocked install-time code execution',
+      tarballSha256: 'abc123',
+      signedFeedFreshness: {
+        feedId: 'incident-feed',
+        issuedAt: '2026-05-14T00:00:00.000Z',
+        expiresAt: '2026-05-20T00:00:00.000Z'
+      },
       canOverride: false,
       suppressed: false
     });

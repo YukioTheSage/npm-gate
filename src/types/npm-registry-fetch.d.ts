@@ -2,6 +2,7 @@ declare module 'npm-registry-fetch' {
   interface FetchOptions {
     registry?: string;
     timeout?: number;
+    signal?: AbortSignal;
     retry?: {
       retries?: number;
       factor?: number;

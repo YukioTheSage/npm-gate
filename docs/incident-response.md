@@ -45,10 +45,11 @@ Then rescan lockfiles and workflow configuration:
 
 ```sh
 npm-gate emergency --json > npm-gate-emergency-report.json
-npm-gate ci --release-audit --json > npm-gate-release-audit-report.json
+npm-gate emergency --sarif > npm-gate-emergency-report.sarif
+npm-gate ci --release-audit --json --progress > npm-gate-release-audit-report.json
 ```
 
-The emergency report lists affected direct and transitive packages, affected versions, dependency paths when available, and block decisions. The release-audit report also performs deep transitive tarball inspection so hidden dependency payloads and artifact deltas are visible before a release resumes. The console output also prints credential-rotation and CI-cleanup checklists.
+The emergency report lists affected direct and transitive packages, affected versions, dependency paths when available, and block decisions. SARIF output uses the same findings for security tooling ingestion. The release-audit report also performs deep transitive tarball inspection so hidden dependency payloads and artifact deltas are visible before a release resumes. The release-audit path is non-executing and does not delegate to a package manager. It defaults to a `300000` ms budget; if the budget expires, npm-gate still emits a valid block report for `release-audit-timeout`. The console output also prints credential-rotation and CI-cleanup checklists.
 
 ## Local Advisory Feed
 
@@ -91,6 +92,9 @@ The feed file must use this shape:
 ```json
 {
   "payload": {
+    "feedId": "incident-feed",
+    "issuedAt": "2026-05-18T00:00:00.000Z",
+    "expiresAt": "2026-05-20T00:00:00.000Z",
     "packages": [
       {
         "name": "compromised-package",
@@ -105,7 +109,7 @@ The feed file must use this shape:
 }
 ```
 
-The signature is verified before any record is trusted. If `signed-feed` is listed in `requiredIntelligenceSources`, missing files, invalid keys, schema errors, and signature failures block CI as unavailable intelligence.
+The signature is verified before any record is trusted. Optional feeds can omit freshness metadata for backward compatibility. If `signed-feed` is listed in `requiredIntelligenceSources`, missing files, invalid keys, schema errors, signature failures, missing freshness metadata, future `issuedAt`, and expired `expiresAt` block CI as unavailable intelligence.
 
 ## Credential Rotation Checklist
 

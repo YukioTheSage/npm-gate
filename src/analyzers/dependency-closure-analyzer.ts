@@ -13,6 +13,8 @@ export interface ResolveDependencyClosureInput {
   manifest: PackageManifest;
   registry: RegistryClient;
   maxPackages: number;
+  signal?: AbortSignal;
+  checkBudget?: (stage: string, packageName?: string, version?: string) => void;
 }
 
 interface PendingDependency {
@@ -46,7 +48,10 @@ export async function resolveDependencyClosure(
 
   for (let index = 0; index < queue.length; index += 1) {
     const next = queue[index]!;
-    const version = await input.registry.resolveVersion(next.name, next.range);
+    input.checkBudget?.('dependency-closure', next.name);
+    const version = await input.registry.resolveVersion(next.name, next.range, {
+      signal: input.signal
+    });
     const key = `${next.name}@${version}`;
     if (seen.has(key)) continue;
 
@@ -57,7 +62,10 @@ export async function resolveDependencyClosure(
     }
 
     seen.add(key);
-    const metadata = await input.registry.getPackageMetadata(next.name);
+    input.checkBudget?.('dependency-closure-metadata', next.name, version);
+    const metadata = await input.registry.getPackageMetadata(next.name, {
+      signal: input.signal
+    });
     const manifest = getVersionManifest(metadata, version) ?? {
       name: next.name,
       version

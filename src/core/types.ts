@@ -52,6 +52,12 @@ export interface AdvisoryInput {
   type: 'malicious' | 'vulnerability';
   severity: Severity;
   summary: string;
+  source?: {
+    type: 'signed-feed';
+    feedId?: string;
+    issuedAt?: string;
+    expiresAt?: string;
+  };
 }
 
 export type PackageSourceType =
@@ -108,10 +114,19 @@ export interface PackageMetadata {
 }
 
 export interface RegistryClient {
-  getPackageMetadata(name: string): Promise<PackageMetadata>;
-  resolveVersion(name: string, range?: string): Promise<string>;
-  fetchTarball?(tarballUrl: string): Promise<Buffer>;
+  getPackageMetadata(name: string, options?: RegistryRequestOptions): Promise<PackageMetadata>;
+  resolveVersion(
+    name: string,
+    range?: string,
+    options?: RegistryRequestOptions
+  ): Promise<string>;
+  fetchTarball?(tarballUrl: string, options?: RegistryRequestOptions): Promise<Buffer>;
   isSupportedTarballUrl?(tarballUrl: string): boolean;
+}
+
+export interface RegistryRequestOptions {
+  signal?: AbortSignal;
+  integrity?: string;
 }
 
 export interface IntelligencePackageQuery {
@@ -234,6 +249,7 @@ export interface PackageFinding {
   matchedSignals?: string[];
   evidenceSummary?: string;
   recommendedFix?: string;
+  tarballSha256?: string;
   policyMode?: PolicyMode;
   allowlist?: {
     used: boolean;
@@ -248,6 +264,13 @@ export interface PackageFinding {
     exceptionId?: string;
     expiresAt?: string;
   };
+}
+
+export interface ScanProgressEvent {
+  stage: string;
+  elapsedMs: number;
+  packageName?: string;
+  version?: string;
 }
 
 export interface ScanReportInput {
@@ -280,6 +303,8 @@ export interface ScanProjectOptions {
   production?: boolean;
   analyzeTarballs?: boolean;
   deepTarballInspection?: boolean;
+  auditTimeoutMs?: number;
+  onProgress?: (event: ScanProgressEvent) => void;
   maxConcurrentEvaluations?: number;
   advisories?: AdvisoryInput[];
   signedIncidentFeeds?: SignedIncidentFeedConfig[];

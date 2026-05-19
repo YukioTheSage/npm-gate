@@ -6,9 +6,11 @@ import type {
   IntelligenceSource,
   LoadedConfig,
   PackageCandidate,
+  PackageFinding,
   PackageManifest,
   RegistryClient,
   RiskSignal,
+  ScanProgressEvent,
   ScanProjectOptions,
   ScanReport,
   SourceVerifier
@@ -73,12 +75,81 @@ import {
   type ScriptAllowlist
 } from '../policy/script-allowlist.js';
 import { applyExceptions, loadExceptions } from '../policy/exceptions.js';
+import { applyReleaseBaseline, loadReleaseBaseline } from '../policy/release-baseline.js';
 import { createJsonReport } from '../reporting/json-reporter.js';
 import { pathExists } from '../utils/fs.js';
 import { parsePackageRef } from '../utils/package-ref.js';
 
 const TOOL_VERSION = '0.1.0';
 const DEFAULT_CANDIDATE_CONCURRENCY = 8;
+
+interface ScanBudgetSnapshot {
+  timeoutMs: number;
+  elapsedMs: number;
+  stage: string;
+  packageName?: string;
+  version?: string;
+}
+
+class ScanBudgetTimeoutError extends Error {
+  constructor(public readonly snapshot: ScanBudgetSnapshot) {
+    super(`Release audit timed out after ${snapshot.timeoutMs}ms during ${snapshot.stage}`);
+  }
+}
+
+class ScanBudget {
+  private readonly startedAt = Date.now();
+  private readonly controller = new AbortController();
+  private readonly timer?: NodeJS.Timeout;
+  private current: Omit<ScanBudgetSnapshot, 'timeoutMs' | 'elapsedMs'> = {
+    stage: 'start'
+  };
+  private expired = false;
+
+  constructor(
+    private readonly timeoutMs: number | undefined,
+    private readonly onProgress: ((event: ScanProgressEvent) => void) | undefined
+  ) {
+    if (timeoutMs) {
+      this.timer = setTimeout(() => {
+        this.expired = true;
+        this.controller.abort(this.timeoutError());
+      }, timeoutMs);
+      this.timer.unref?.();
+    }
+  }
+
+  get signal(): AbortSignal {
+    return this.controller.signal;
+  }
+
+  check(stage: string, packageName?: string, version?: string): void {
+    this.current = { stage, packageName, version };
+    const elapsedMs = Date.now() - this.startedAt;
+    this.onProgress?.({ stage, packageName, version, elapsedMs });
+    if (this.timeoutMs && elapsedMs >= this.timeoutMs) {
+      this.expired = true;
+      this.controller.abort(this.timeoutError());
+      throw this.timeoutError();
+    }
+  }
+
+  isExpired(): boolean {
+    return this.expired || Boolean(this.timeoutMs && Date.now() - this.startedAt >= this.timeoutMs);
+  }
+
+  timeoutError(): ScanBudgetTimeoutError {
+    return new ScanBudgetTimeoutError({
+      timeoutMs: this.timeoutMs ?? 0,
+      elapsedMs: Date.now() - this.startedAt,
+      ...this.current
+    });
+  }
+
+  dispose(): void {
+    if (this.timer) clearTimeout(this.timer);
+  }
+}
 
 interface EvaluationContext {
   loaded: LoadedConfig;
@@ -90,6 +161,7 @@ interface EvaluationContext {
   scriptAllowlist: ScriptAllowlist;
   sourceVerifier: SourceVerifier;
   signatureVerifier?: SignatureVerifier;
+  budget: ScanBudget;
 }
 
 interface EvaluatedPackage {
@@ -130,7 +202,21 @@ async function loadConfiguredSignedIncidentAdvisories(
   const advisories: AdvisoryInput[] = [];
   for (const feed of feeds) {
     try {
-      advisories.push(...(await loadSignedIncidentFeed(feed)).packages);
+      const signedFeed = await loadSignedIncidentFeed(feed, {
+        requireFreshness: required,
+        now: options.now
+      });
+      advisories.push(
+        ...signedFeed.packages.map((advisory) => ({
+          ...advisory,
+          source: {
+            type: 'signed-feed' as const,
+            feedId: signedFeed.feedId,
+            issuedAt: signedFeed.issuedAt,
+            expiresAt: signedFeed.expiresAt
+          }
+        }))
+      );
     } catch (error) {
       if (required) {
         context.intelligenceFailures.set(
@@ -270,6 +356,7 @@ async function configuredSourceVerificationSignals(
   );
   const signals: RiskSignal[] = [];
   for (const rule of rules) {
+    context.budget.check('source-verification', packageName, version);
     signals.push(
       ...(await sourceVerificationSignals({
         packageName,
@@ -279,6 +366,7 @@ async function configuredSourceVerificationSignals(
         verifier: context.sourceVerifier
       }))
     );
+    context.budget.check('source-verification', packageName, version);
   }
   return signals;
 }
@@ -298,6 +386,7 @@ async function configuredSignatureVerificationSignals(
 ): Promise<RiskSignal[]> {
   if (!signatureVerificationEnabled(context.loaded)) return [];
   const required = context.loaded.policy.requireCryptographicSignatureVerification;
+  context.budget.check('signature-verification', packageName, version);
   const result = context.signatureVerifier
     ? await context.signatureVerifier.verify({
         cwd: options.cwd,
@@ -308,6 +397,7 @@ async function configuredSignatureVerificationSignals(
         status: 'unavailable' as const,
         message: 'No cryptographic signature verifier configured'
       };
+  context.budget.check('signature-verification', packageName, version);
 
   return signatureVerificationSignals({
     packageName,
@@ -334,9 +424,16 @@ async function evaluateCandidate(
   if (candidate.sourceType === 'git') return [{ candidate, signals }];
 
   try {
-    const metadata = await registry.getPackageMetadata(candidate.name);
+    context.budget.check('registry-metadata', candidate.name, candidate.version);
+    const metadata = await registry.getPackageMetadata(candidate.name, {
+      signal: context.budget.signal
+    });
     const version =
-      candidate.version ?? (await registry.resolveVersion(candidate.name, candidate.spec));
+      candidate.version ??
+      (await registry.resolveVersion(candidate.name, candidate.spec, {
+        signal: context.budget.signal
+      }));
+    context.budget.check('registry-metadata', candidate.name, version);
     const versionManifest = getVersionManifest(metadata, version);
     const previousVersion = nearestPreviousVersion(metadata, version);
     const previousManifest = previousVersion
@@ -400,7 +497,6 @@ async function evaluateCandidate(
         expected: expectedTrustedPublishing
       })
     );
-    signals.push(...(await configuredSourceVerificationSignals(current, context)));
     const signature = signatureSignal(
       current,
       loaded.policy.warnMissingRegistrySignature,
@@ -421,7 +517,8 @@ async function evaluateCandidate(
         manifest: current,
         requireTarballInspection: loaded.policy.requireTarballInspection,
         requireIntegrityMatch: loaded.policy.requireIntegrityMatch,
-        fullTextTarballScanning: loaded.policy.fullTextTarballScanning
+        fullTextTarballScanning: loaded.policy.fullTextTarballScanning,
+        budget: context.budget
       });
       currentInspection = currentTarball.inspection;
       signals.push(...currentTarball.signals);
@@ -431,11 +528,20 @@ async function evaluateCandidate(
         cache: context.tarballCache,
         manifest: previousManifest,
         requireIntegrityMatch: loaded.policy.requireIntegrityMatch,
-        fullTextTarballScanning: loaded.policy.fullTextTarballScanning
+        fullTextTarballScanning: loaded.policy.fullTextTarballScanning,
+        budget: context.budget
       });
       previousInspection = previousTarball.inspection;
       previousTarballUnavailable = previousTarball.unavailable;
     }
+    signals.push(
+      ...(
+        await configuredSourceVerificationSignals(
+          currentInspection?.manifest ?? current,
+          context
+        )
+      )
+    );
     signals.push(
       ...artifactDiffSignals({
         previousManifest,
@@ -479,7 +585,12 @@ async function evaluateCandidate(
     }
 
     const evaluated: EvaluatedPackage[] = [
-      { candidate, signals, integrity: current.dist?.integrity }
+      {
+        candidate,
+        signals,
+        integrity: current.dist?.integrity,
+        tarballSha256: currentInspection?.sha256
+      }
     ];
     if (loaded.policy.inspectTransitiveDependencies) {
       try {
@@ -487,12 +598,14 @@ async function evaluateCandidate(
           ...(await evaluateTransitiveDependencies(current, registry, options, context))
         );
       } catch (error) {
+        if (context.budget.isExpired()) throw context.budget.timeoutError();
         signals.push(dependencyClosureUninspectable(candidate, error));
       }
     }
 
     return evaluated;
   } catch (error) {
+    if (context.budget.isExpired()) throw context.budget.timeoutError();
     signals.push({
       id: 'unknown-package',
       score: 20,
@@ -566,7 +679,10 @@ async function evaluateTransitiveDependencies(
   const closure = await resolveDependencyClosure({
     manifest: rootManifest,
     registry,
-    maxPackages: loaded.policy.maxDependencyClosurePackages
+    maxPackages: loaded.policy.maxDependencyClosurePackages,
+    signal: context.budget.signal,
+    checkBudget: (stage, packageName, version) =>
+      context.budget.check(stage, packageName, version)
   });
   const evaluated: EvaluatedPackage[] = [];
 
@@ -650,7 +766,6 @@ async function evaluateTransitiveDependencies(
         expected: expectedTrustedPublishing
       })
     );
-    signals.push(...(await configuredSourceVerificationSignals(dependency.manifest, context)));
     const signature = signatureSignal(
       dependency.manifest,
       loaded.policy.warnMissingRegistrySignature,
@@ -679,7 +794,8 @@ async function evaluateTransitiveDependencies(
         manifest: dependency.manifest,
         requireTarballInspection: loaded.policy.requireTarballInspection,
         requireIntegrityMatch: loaded.policy.requireIntegrityMatch,
-        fullTextTarballScanning: loaded.policy.fullTextTarballScanning
+        fullTextTarballScanning: loaded.policy.fullTextTarballScanning,
+        budget: context.budget
       });
       currentInspection = currentTarball.inspection;
       signals.push(...currentTarball.signals);
@@ -689,11 +805,20 @@ async function evaluateTransitiveDependencies(
         cache: context.tarballCache,
         manifest: previousManifest,
         requireIntegrityMatch: loaded.policy.requireIntegrityMatch,
-        fullTextTarballScanning: loaded.policy.fullTextTarballScanning
+        fullTextTarballScanning: loaded.policy.fullTextTarballScanning,
+        budget: context.budget
       });
       previousInspection = previousTarball.inspection;
       previousTarballUnavailable = previousTarball.unavailable;
     }
+    signals.push(
+      ...(
+        await configuredSourceVerificationSignals(
+          currentInspection?.manifest ?? dependency.manifest,
+          context
+        )
+      )
+    );
     signals.push(
       ...artifactDiffSignals({
         previousManifest,
@@ -751,7 +876,8 @@ async function evaluateTransitiveDependencies(
         sourceType: 'registry'
       },
       signals: withDependencyPath(signals, dependency.dependencyPath),
-      integrity: dependency.manifest.dist?.integrity
+      integrity: dependency.manifest.dist?.integrity,
+      tarballSha256: currentInspection?.sha256
     });
   }
 
@@ -830,6 +956,49 @@ function inspectedPackageSize(
   return inspection?.entries.reduce((sum, entry) => sum + entry.size, 0);
 }
 
+function releaseAuditTimeoutFinding(error: ScanBudgetTimeoutError): PackageFinding {
+  const { timeoutMs, elapsedMs, stage, packageName, version } = error.snapshot;
+  return {
+    id: 'release-audit-timeout',
+    package: 'gate:release-audit',
+    decision: 'block',
+    severity: 'high',
+    score: 100,
+    reasons: [`Release audit exceeded the configured ${timeoutMs}ms execution budget`],
+    evidence: [
+      {
+        type: 'release-audit-timeout',
+        message: 'Release audit execution budget exceeded',
+        value: { timeoutMs, elapsedMs, stage, packageName, version }
+      }
+    ],
+    remediation: [
+      'Retry with a warm registry cache or increase --audit-timeout-ms after review.',
+      'Do not release until the full release audit completes or the timeout is explicitly accepted.'
+    ],
+    canOverride: false,
+    matchedSignals: ['release-audit-timeout'],
+    evidenceSummary: 'Release audit execution budget exceeded',
+    recommendedFix: 'Retry with a warm registry cache or increase the release-audit timeout.'
+  };
+}
+
+function timeoutReport(input: {
+  startedAt: string;
+  loaded: LoadedConfig;
+  error: ScanBudgetTimeoutError;
+}): ScanReport {
+  return createJsonReport({
+    startedAt: input.startedAt,
+    toolVersion: TOOL_VERSION,
+    mode: input.loaded.mode,
+    policyMode: input.loaded.policyMode,
+    policyPath: input.loaded.path,
+    configSource: input.loaded.source,
+    findings: [releaseAuditTimeoutFinding(input.error)]
+  });
+}
+
 async function registryTarballInspection(input: {
   registry: RegistryClient;
   cache: Map<string, Promise<RegistryPackageTarballInspection | undefined>>;
@@ -837,6 +1006,7 @@ async function registryTarballInspection(input: {
   requireTarballInspection: boolean;
   requireIntegrityMatch: boolean;
   fullTextTarballScanning: boolean;
+  budget: ScanBudget;
 }): Promise<{ inspection?: RegistryPackageTarballInspection; signals: RiskSignal[] }> {
   const tarballUrl = input.manifest.dist?.tarball;
   if (!tarballUrl) {
@@ -855,14 +1025,17 @@ async function registryTarballInspection(input: {
   const integrity = input.requireIntegrityMatch ? input.manifest.dist?.integrity : undefined;
   const key = `${input.manifest.name ?? 'unknown'}@${input.manifest.version ?? 'unknown'}:${integrity ?? tarballUrl}:${input.fullTextTarballScanning ? 'full-text' : 'sample'}`;
   try {
+    input.budget.check('registry-tarball', input.manifest.name, input.manifest.version);
     let inspection = input.cache.get(key);
     if (!inspection) {
       inspection = inspectRegistryPackageTarball(input.registry, tarballUrl, integrity, {
-        fullTextScanning: input.fullTextTarballScanning
+        fullTextScanning: input.fullTextTarballScanning,
+        signal: input.budget.signal
       });
       input.cache.set(key, inspection);
     }
     const result = await inspection;
+    input.budget.check('registry-tarball', input.manifest.name, input.manifest.version);
     if (!result) {
       return input.requireTarballInspection
         ? {
@@ -893,6 +1066,7 @@ async function registryTarballInspection(input: {
       ]
     };
   } catch (error) {
+    if (input.budget.isExpired()) throw input.budget.timeoutError();
     return {
       signals: [registryTarballUninspectable('Unable to inspect registry package tarball', error)]
     };
@@ -905,6 +1079,7 @@ async function previousRegistryTarballInspection(input: {
   manifest?: PackageManifest;
   requireIntegrityMatch: boolean;
   fullTextTarballScanning: boolean;
+  budget: ScanBudget;
 }): Promise<{ inspection?: RegistryPackageTarballInspection; unavailable?: string }> {
   if (!input.manifest) return {};
   if (!input.manifest.dist?.tarball) return {};
@@ -914,7 +1089,8 @@ async function previousRegistryTarballInspection(input: {
     manifest: input.manifest,
     requireTarballInspection: false,
     requireIntegrityMatch: input.requireIntegrityMatch,
-    fullTextTarballScanning: input.fullTextTarballScanning
+    fullTextTarballScanning: input.fullTextTarballScanning,
+    budget: input.budget
   });
   if (result.inspection) return { inspection: result.inspection };
   return { unavailable: result.signals[0]?.message ?? 'Previous package tarball could not be inspected' };
@@ -996,12 +1172,15 @@ async function projectPolicySignals(
 export async function evaluatePackages(
   options: ScanProjectOptions & { candidates: PackageCandidate[] }
 ): Promise<ScanReport> {
+  const startedAt = (options.now ?? new Date()).toISOString();
   const loaded = await loadConfig({
     cwd: options.cwd,
     env: options.env,
     profile: configProfile(options),
     policyMode: options.policyMode ?? (options.strict ? 'strict' : undefined)
   });
+  const budget = new ScanBudget(options.auditTimeoutMs, options.onProgress);
+  try {
   const registry =
     options.registry ??
     new NpmRegistryClient({
@@ -1011,6 +1190,10 @@ export async function evaluatePackages(
   const allowlist = await loadAllowlist(options.cwd);
   const scriptAllowlist = await loadScriptAllowlist(options.cwd);
   const exceptions = await loadExceptions(options.cwd);
+  const releaseBaseline =
+    loaded.mode === 'ci' && options.deepTarballInspection
+      ? await loadReleaseBaseline(options.cwd, options.now)
+      : { entries: [] };
   const findings = [];
   const signatureVerifier =
     options.signatureVerifier ??
@@ -1027,9 +1210,11 @@ export async function evaluatePackages(
     transitiveEvaluated: new Set(),
     scriptAllowlist,
     sourceVerifier: options.sourceVerifier ?? new GitHubSourceVerifier(),
-    signatureVerifier
+    signatureVerifier,
+    budget
   };
 
+  budget.check('start');
   const evaluatedCandidateGroups = await mapWithConcurrency(
     options.candidates,
     options.maxConcurrentEvaluations ?? DEFAULT_CANDIDATE_CONCURRENCY,
@@ -1110,6 +1295,7 @@ export async function evaluatePackages(
     );
   }
 
+  budget.check('project-policy');
   for (const projectFinding of await projectPolicySignals(options, loaded)) {
     findings.push(
       decidePackage({
@@ -1122,16 +1308,32 @@ export async function evaluatePackages(
       })
     );
   }
+  budget.check('project-policy');
 
   return createJsonReport({
-    startedAt: (options.now ?? new Date()).toISOString(),
+    startedAt,
     toolVersion: TOOL_VERSION,
     mode: loaded.mode,
     policyMode: loaded.policyMode,
     policyPath: loaded.path,
     configSource: loaded.source,
-    findings: applyExceptions(exceptions, findings, options.now)
+    findings: applyExceptions(
+      exceptions,
+      applyReleaseBaseline(findings, releaseBaseline, options.now),
+      options.now
+    )
   });
+  } catch (error) {
+    if (error instanceof ScanBudgetTimeoutError) {
+      return timeoutReport({ startedAt, loaded, error });
+    }
+    if (budget.isExpired()) {
+      return timeoutReport({ startedAt, loaded, error: budget.timeoutError() });
+    }
+    throw error;
+  } finally {
+    budget.dispose();
+  }
 }
 
 export async function scanProject(options: ScanProjectOptions): Promise<ScanReport> {

@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { join } from 'node:path';
 import { beforeEach, describe, expect, test, vi } from 'vitest';
 import type { PackageMetadata } from '../../src/core/types.js';
 
@@ -31,6 +32,13 @@ vi.mock('../../src/utils/fs.js', () => ({
 }));
 
 const { NpmRegistryClient } = await import('../../src/registry/client.js');
+
+const workspaceCwd = 'C:\\workspace';
+const metadataCacheDir = join(workspaceCwd, '.npm-gate', 'cache', 'metadata');
+
+function metadataCachePath(name: string): string {
+  return join(metadataCacheDir, `${encodeURIComponent(name)}.json`);
+}
 
 function metadata(overrides: Partial<PackageMetadata> = {}): PackageMetadata {
   return {
@@ -67,7 +75,7 @@ describe('npm registry client', () => {
     const response = metadata();
     mocks.registryFetchJson.mockResolvedValue(response);
     const client = new NpmRegistryClient({
-      cwd: 'C:\\workspace',
+      cwd: workspaceCwd,
       registryUrl: 'https://registry.example/'
     });
 
@@ -87,9 +95,9 @@ describe('npm registry client', () => {
         timeout: 10_000
       })
     );
-    expect(mocks.ensureDir).toHaveBeenCalledWith('C:\\workspace\\.npm-gate\\cache\\metadata');
+    expect(mocks.ensureDir).toHaveBeenCalledWith(metadataCacheDir);
     expect(mocks.writeFile).toHaveBeenCalledWith(
-      'C:\\workspace\\.npm-gate\\cache\\metadata\\%40scope%2Fpkg.json',
+      metadataCachePath('@scope/pkg'),
       `${JSON.stringify(response, null, 2)}\n`,
       'utf8'
     );
@@ -101,26 +109,21 @@ describe('npm registry client', () => {
     mocks.pathExists.mockResolvedValue(true);
     mocks.readFile.mockResolvedValue(JSON.stringify(cached));
     const client = new NpmRegistryClient({
-      cwd: 'C:\\workspace',
+      cwd: workspaceCwd,
       registryUrl: 'https://registry.example/'
     });
 
     await expect(client.getPackageMetadata('cached')).resolves.toEqual(cached);
 
-    expect(mocks.pathExists).toHaveBeenCalledWith(
-      'C:\\workspace\\.npm-gate\\cache\\metadata\\cached.json'
-    );
-    expect(mocks.readFile).toHaveBeenCalledWith(
-      'C:\\workspace\\.npm-gate\\cache\\metadata\\cached.json',
-      'utf8'
-    );
+    expect(mocks.pathExists).toHaveBeenCalledWith(metadataCachePath('cached'));
+    expect(mocks.readFile).toHaveBeenCalledWith(metadataCachePath('cached'), 'utf8');
   });
 
   test('throws a redacted registry metadata error when no cache exists', async () => {
     mocks.registryFetchJson.mockRejectedValue(new Error('failed with NPM_TOKEN=secret-token'));
     mocks.pathExists.mockResolvedValue(false);
     const client = new NpmRegistryClient({
-      cwd: 'C:\\workspace',
+      cwd: workspaceCwd,
       registryUrl: 'https://registry.example/'
     });
 
@@ -140,20 +143,17 @@ describe('npm registry client', () => {
   test('reads metadata from cache in offline mode', async () => {
     const cached = metadata({ name: 'offline' });
     mocks.readFile.mockResolvedValue(JSON.stringify(cached));
-    const client = new NpmRegistryClient({ cwd: 'C:\\workspace', offline: true });
+    const client = new NpmRegistryClient({ cwd: workspaceCwd, offline: true });
 
     await expect(client.getPackageMetadata('offline')).resolves.toEqual(cached);
 
     expect(mocks.registryFetchJson).not.toHaveBeenCalled();
-    expect(mocks.readFile).toHaveBeenCalledWith(
-      'C:\\workspace\\.npm-gate\\cache\\metadata\\offline.json',
-      'utf8'
-    );
+    expect(mocks.readFile).toHaveBeenCalledWith(metadataCachePath('offline'), 'utf8');
   });
 
   test('resolves latest, exact, and semver package versions', async () => {
     mocks.registryFetchJson.mockResolvedValue(metadata());
-    const client = new NpmRegistryClient({ cwd: 'C:\\workspace' });
+    const client = new NpmRegistryClient({ cwd: workspaceCwd });
 
     await expect(client.resolveVersion('fixture')).resolves.toBe('1.2.0');
     await expect(client.resolveVersion('fixture', 'latest')).resolves.toBe('1.2.0');
@@ -167,7 +167,7 @@ describe('npm registry client', () => {
 
   test('accepts only configured or npmjs registry tarball URLs', () => {
     const client = new NpmRegistryClient({
-      cwd: 'C:\\workspace',
+      cwd: workspaceCwd,
       registryUrl: 'https://registry.example/npm/'
     });
 
@@ -193,7 +193,7 @@ describe('npm registry client', () => {
         arrayBuffer: async () => Uint8Array.from([7, 8, 9]).buffer
       });
     const client = new NpmRegistryClient({
-      cwd: 'C:\\workspace',
+      cwd: workspaceCwd,
       registryUrl: 'https://registry.example/'
     });
     const tarball = 'https://registry.example/pkg/-/pkg-1.0.0.tgz';
@@ -220,7 +220,7 @@ describe('npm registry client', () => {
     mocks.registryFetch.mockResolvedValue(buffer);
     mocks.pathExists.mockResolvedValue(false);
     const client = new NpmRegistryClient({
-      cwd: 'C:\\workspace',
+      cwd: workspaceCwd,
       registryUrl: 'https://registry.example/'
     });
     const tarball = 'https://registry.example/pkg/-/pkg-1.0.0.tgz';
@@ -243,7 +243,7 @@ describe('npm registry client', () => {
     mocks.pathExists.mockResolvedValue(true);
     mocks.readFile.mockResolvedValue(cached);
     const client = new NpmRegistryClient({
-      cwd: 'C:\\workspace',
+      cwd: workspaceCwd,
       registryUrl: 'https://registry.example/'
     });
 
@@ -263,7 +263,7 @@ describe('npm registry client', () => {
     mocks.readFile.mockResolvedValue(cached);
     mocks.registryFetch.mockResolvedValue(fresh);
     const client = new NpmRegistryClient({
-      cwd: 'C:\\workspace',
+      cwd: workspaceCwd,
       registryUrl: 'https://registry.example/'
     });
     const tarball = 'https://registry.example/pkg/-/pkg-1.0.0.tgz';
@@ -282,7 +282,7 @@ describe('npm registry client', () => {
 
   test('refuses unsupported tarball URLs and unsupported response shapes', async () => {
     const client = new NpmRegistryClient({
-      cwd: 'C:\\workspace',
+      cwd: workspaceCwd,
       registryUrl: 'https://registry.example/'
     });
 

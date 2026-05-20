@@ -9,9 +9,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/aix-ppc64",
@@ -22,9 +22,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/aix-ppc64",
@@ -37,9 +37,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/android-arm",
@@ -53,9 +53,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/android-arm",
@@ -69,9 +69,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/android-arm",
@@ -87,9 +87,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/android-arm64",
@@ -100,9 +100,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/android-arm64",
@@ -113,9 +113,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/android-arm64",
@@ -128,9 +128,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/android-x64",
@@ -144,9 +144,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/android-x64",
@@ -160,9 +160,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/android-x64",
@@ -178,9 +178,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/darwin-arm64",
@@ -191,9 +191,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/darwin-arm64",
@@ -204,9 +204,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/darwin-arm64",
@@ -219,9 +219,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/darwin-x64",
@@ -232,9 +232,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/darwin-x64",
@@ -245,9 +245,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/darwin-x64",
@@ -260,9 +260,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/freebsd-arm64",
@@ -273,9 +273,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/freebsd-arm64",
@@ -286,9 +286,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/freebsd-arm64",
@@ -301,9 +301,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/freebsd-x64",
@@ -314,9 +314,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/freebsd-x64",
@@ -327,9 +327,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/freebsd-x64",
@@ -342,9 +342,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-arm",
@@ -355,9 +355,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-arm",
@@ -368,9 +368,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-arm",
@@ -383,9 +383,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-arm64",
@@ -396,9 +396,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-arm64",
@@ -409,9 +409,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-arm64",
@@ -424,9 +424,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-ia32",
@@ -437,9 +437,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-ia32",
@@ -450,9 +450,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-ia32",
@@ -465,9 +465,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-loong64",
@@ -478,9 +478,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-loong64",
@@ -491,9 +491,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-loong64",
@@ -506,9 +506,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-mips64el",
@@ -519,9 +519,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-mips64el",
@@ -532,9 +532,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-mips64el",
@@ -547,9 +547,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-ppc64",
@@ -560,9 +560,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-ppc64",
@@ -573,9 +573,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-ppc64",
@@ -588,9 +588,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-riscv64",
@@ -601,9 +601,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-riscv64",
@@ -614,9 +614,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-riscv64",
@@ -629,9 +629,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-s390x",
@@ -642,9 +642,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-s390x",
@@ -655,9 +655,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-s390x",
@@ -670,9 +670,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-x64",
@@ -683,9 +683,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-x64",
@@ -696,9 +696,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/linux-x64",
@@ -711,9 +711,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/netbsd-arm64",
@@ -724,9 +724,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/netbsd-arm64",
@@ -737,9 +737,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/netbsd-arm64",
@@ -752,9 +752,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/netbsd-x64",
@@ -765,9 +765,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/netbsd-x64",
@@ -778,9 +778,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/netbsd-x64",
@@ -793,9 +793,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/openbsd-arm64",
@@ -806,9 +806,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/openbsd-arm64",
@@ -819,9 +819,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/openbsd-arm64",
@@ -834,9 +834,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/openbsd-x64",
@@ -847,9 +847,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/openbsd-x64",
@@ -860,9 +860,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/openbsd-x64",
@@ -875,9 +875,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/openharmony-arm64",
@@ -891,9 +891,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/openharmony-arm64",
@@ -907,9 +907,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/openharmony-arm64",
@@ -925,9 +925,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/sunos-x64",
@@ -938,9 +938,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/sunos-x64",
@@ -951,9 +951,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/sunos-x64",
@@ -966,9 +966,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/win32-arm64",
@@ -980,9 +980,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/win32-arm64",
@@ -994,9 +994,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/win32-arm64",
@@ -1010,9 +1010,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/win32-ia32",
@@ -1024,9 +1024,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/win32-ia32",
@@ -1038,9 +1038,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/win32-ia32",
@@ -1054,9 +1054,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/win32-x64",
@@ -1068,9 +1068,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/win32-x64",
@@ -1082,9 +1082,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@esbuild/win32-x64",
@@ -1098,9 +1098,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@eslint-community/eslint-utils",
@@ -1114,9 +1114,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@eslint-community/regexpp",
@@ -1129,9 +1129,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@eslint/config-array",
@@ -1147,9 +1147,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@eslint/config-helpers",
@@ -1161,9 +1161,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@eslint/config-helpers",
@@ -1176,9 +1176,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@eslint/core",
@@ -1191,9 +1191,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@eslint/js",
@@ -1206,24 +1206,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@eslint/js",
-      "version": "9.39.4",
-      "findingId": "manifest-metadata-change:@eslint/js@9.39.4",
-      "tarballSha256": "e2c10c68d02d3fcd90872de82fd3c56dd5cc49a5810c0f94cd990f894706efad",
-      "matchedSignals": [
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@eslint/object-schema",
@@ -1236,9 +1221,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@eslint/plugin-kit",
@@ -1251,9 +1236,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@gar/promise-retry",
@@ -1269,9 +1254,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@humanfs/core",
@@ -1292,9 +1277,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@humanfs/node",
@@ -1315,9 +1300,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@humanfs/types",
@@ -1334,9 +1319,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@humanwhocodes/module-importer",
@@ -1352,9 +1337,9 @@
         "prepare"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@humanwhocodes/retry",
@@ -1374,9 +1359,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@isaacs/fs-minipass",
@@ -1393,9 +1378,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@jridgewell/gen-mapping",
@@ -1414,9 +1399,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@jridgewell/resolve-uri",
@@ -1434,32 +1419,30 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@jridgewell/sourcemap-codec",
-      "version": "1.6.0-beta.0",
-      "findingId": "lifecycle-script:@jridgewell/sourcemap-codec@1.6.0-beta.0",
-      "tarballSha256": "793583f13e79797182eade9636f51a32fbba799c433cd7a42e5545f43d2899b6",
+      "version": "1.5.5",
+      "findingId": "lifecycle-script:@jridgewell/sourcemap-codec@1.5.5",
+      "tarballSha256": "47ad3b0d20a2e5e31ed65049829440fb1e3d4ac554d93f8040562c1821816585",
       "matchedSignals": [
         "frontend-runtime-obfuscated-payload",
         "lifecycle-package-manager-recursion",
         "lifecycle-script",
         "manifest-metadata-change",
         "new-package-name-ci",
-        "new-release",
         "obfuscated browser payload",
         "obfuscated-code-pattern",
         "package manager recursion",
-        "prepublishOnly",
-        "source-repository-changed"
+        "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@jridgewell/trace-mapping",
@@ -1479,9 +1462,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@nodelib/fs.scandir",
@@ -1497,9 +1480,9 @@
         "patch release"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@nodelib/fs.stat",
@@ -1515,9 +1498,9 @@
         "patch release"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@nodelib/fs.walk",
@@ -1528,9 +1511,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@npmcli/agent",
@@ -1542,9 +1525,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@npmcli/fs",
@@ -1556,9 +1539,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@npmcli/redact",
@@ -1570,9 +1553,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@pinojs/redact",
@@ -1589,9 +1572,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-android-arm-eabi",
@@ -1605,9 +1588,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-android-arm64",
@@ -1621,9 +1604,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-darwin-arm64",
@@ -1637,9 +1620,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-darwin-x64",
@@ -1653,9 +1636,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-freebsd-arm64",
@@ -1669,9 +1652,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-freebsd-x64",
@@ -1685,9 +1668,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-arm-gnueabihf",
@@ -1701,9 +1684,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-arm-musleabihf",
@@ -1717,9 +1700,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-arm64-gnu",
@@ -1733,9 +1716,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-arm64-musl",
@@ -1749,9 +1732,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-loong64-gnu",
@@ -1765,9 +1748,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-loong64-musl",
@@ -1781,9 +1764,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-ppc64-gnu",
@@ -1797,9 +1780,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-ppc64-musl",
@@ -1813,9 +1796,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-riscv64-gnu",
@@ -1829,9 +1812,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-riscv64-musl",
@@ -1845,9 +1828,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-s390x-gnu",
@@ -1861,9 +1844,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-x64-gnu",
@@ -1877,9 +1860,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-linux-x64-musl",
@@ -1893,9 +1876,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-openbsd-x64",
@@ -1909,9 +1892,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-openharmony-arm64",
@@ -1925,9 +1908,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-win32-arm64-msvc",
@@ -1941,9 +1924,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-win32-ia32-msvc",
@@ -1957,9 +1940,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-win32-x64-gnu",
@@ -1973,9 +1956,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@rollup/rollup-win32-x64-msvc",
@@ -1989,9 +1972,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@types/chai",
@@ -2007,9 +1990,9 @@
         "patch release"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@types/deep-eql",
@@ -2020,9 +2003,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@types/esrecurse",
@@ -2033,9 +2016,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@types/estree",
@@ -2046,9 +2029,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@types/estree",
@@ -2059,9 +2042,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@types/json-schema",
@@ -2072,9 +2055,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@types/node",
@@ -2093,30 +2076,9 @@
         "process-env-network-exfil"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@types/node",
-      "version": "25.9.0",
-      "findingId": "new-release:@types/node@25.9.0",
-      "tarballSha256": "6896dc4fa579cfac3b88451ee5099b2b611e3fc46532ba1b0c1d73cc44f9ca54",
-      "matchedSignals": [
-        "child-process-network-exfil",
-        "frontend-runtime-obfuscated-payload",
-        "install-downloader-pattern",
-        "invisible-unicode-source",
-        "new-package-name-ci",
-        "new-release",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "process-env-network-exfil"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@types/semver",
@@ -2127,22 +2089,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@types/semver",
-      "version": "7.7.1",
-      "findingId": "new-package-name-ci:@types/semver@7.7.1",
-      "tarballSha256": "5e01f3e32811713bccfa1a5a98715870106c3c219cd2d8a8b7dc8321b2621abd",
-      "matchedSignals": [
-        "new-package-name-ci"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/eslint-plugin",
@@ -2157,28 +2106,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@typescript-eslint/eslint-plugin",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:@typescript-eslint/eslint-plugin@8.59.5-alpha.1",
-      "tarballSha256": "09c87258a379c6e762cab029caaef947c79a7a8a08a6879c3c1e44cbd132bc5f",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "new-release",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/parser",
@@ -2193,28 +2123,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@typescript-eslint/parser",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:@typescript-eslint/parser@8.59.5-alpha.1",
-      "tarballSha256": "dcb05fc00b9134f5c798cdfe11e0eca47b04bfbd801bf8a92f8dc5dea93a138e",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "new-release",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/project-service",
@@ -2229,28 +2140,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@typescript-eslint/project-service",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:@typescript-eslint/project-service@8.59.5-alpha.1",
-      "tarballSha256": "6d2cde383ef2f2ed99cbd85d8273d515e58643a0508fb66344e77ec6a27a18c9",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "new-release",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/scope-manager",
@@ -2265,28 +2157,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@typescript-eslint/scope-manager",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:@typescript-eslint/scope-manager@8.59.5-alpha.1",
-      "tarballSha256": "605be435df9be9e312284efc05f58a092e613a55946fe3a5825ea5fe64819770",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "new-release",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/tsconfig-utils",
@@ -2300,28 +2173,26 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/tsconfig-utils",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:@typescript-eslint/tsconfig-utils@8.59.5-alpha.1",
-      "tarballSha256": "b14919510ee67a3a00cf7725608e7bec5b0765f040d4eadce9d9e354dc80bcd6",
+      "version": "8.59.4",
+      "findingId": "new-release:@typescript-eslint/tsconfig-utils@8.59.4",
+      "tarballSha256": "ba8c36bfff30733c9ce0868d563204b7203d485001e2cf47c454ab23e1f9614c",
       "matchedSignals": [
         "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
         "new-package-name-ci",
         "new-release",
         "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
+        "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/type-utils",
@@ -2336,28 +2207,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@typescript-eslint/type-utils",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:@typescript-eslint/type-utils@8.59.5-alpha.1",
-      "tarballSha256": "e323dd28e46fb3ab175ee7d8c83b0768af08ead0f3df971abff2784ce062abf2",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "new-release",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/types",
@@ -2371,28 +2223,26 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/types",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:@typescript-eslint/types@8.59.5-alpha.1",
-      "tarballSha256": "6add0bcb6cb11e7fd49f0dacf7a1f73807c99c2f4a305c4580f21ed89cbcc5f9",
+      "version": "8.59.4",
+      "findingId": "new-release:@typescript-eslint/types@8.59.4",
+      "tarballSha256": "90a860f61e8e2f32fa53a3801ad8da7fcf69db6d2001a680cc9ff9c28a3eaaad",
       "matchedSignals": [
         "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
         "new-package-name-ci",
         "new-release",
         "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
+        "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/typescript-estree",
@@ -2407,28 +2257,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@typescript-eslint/typescript-estree",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:@typescript-eslint/typescript-estree@8.59.5-alpha.1",
-      "tarballSha256": "c28aaed6e1570bd051ef3bde4f2c46542f8fd7e4d982bd200cd0cae0f1174d70",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "new-release",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/utils",
@@ -2443,28 +2274,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@typescript-eslint/utils",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:@typescript-eslint/utils@8.59.5-alpha.1",
-      "tarballSha256": "833081c2e80fe64079c353171de09aa5ab3c14e4af5dfed97d42212a62aba4f4",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "new-release",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@typescript-eslint/visitor-keys",
@@ -2479,28 +2291,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "@typescript-eslint/visitor-keys",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:@typescript-eslint/visitor-keys@8.59.5-alpha.1",
-      "tarballSha256": "6ff03462da708a3769b47c439c0470d9718ab47deb359566d6c64b166ca9954d",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "new-release",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@vitest/coverage-v8",
@@ -2516,9 +2309,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@vitest/expect",
@@ -2533,9 +2326,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@vitest/mocker",
@@ -2551,9 +2344,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@vitest/pretty-format",
@@ -2567,9 +2360,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@vitest/runner",
@@ -2584,9 +2377,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@vitest/snapshot",
@@ -2601,9 +2394,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@vitest/spy",
@@ -2617,9 +2410,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "@vitest/utils",
@@ -2634,9 +2427,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "acorn-jsx",
@@ -2650,9 +2443,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "acorn",
@@ -2672,9 +2465,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "agent-base",
@@ -2688,9 +2481,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "ajv",
@@ -2708,9 +2501,9 @@
         "prepublish"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "any-promise",
@@ -2730,9 +2523,9 @@
         "suspicious-package-file-count-increase"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "assertion-error",
@@ -2744,9 +2537,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "atomic-sleep",
@@ -2758,9 +2551,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "balanced-match",
@@ -2776,9 +2569,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "brace-expansion",
@@ -2794,9 +2587,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "braces",
@@ -2808,9 +2601,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "bundle-require",
@@ -2827,9 +2620,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "cac",
@@ -2845,9 +2638,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "cacache",
@@ -2862,9 +2655,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "chai",
@@ -2879,9 +2672,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "check-error",
@@ -2898,9 +2691,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "chokidar",
@@ -2911,9 +2704,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "chownr",
@@ -2935,9 +2728,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "commander",
@@ -2951,25 +2744,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "commander",
-      "version": "14.0.3",
-      "findingId": "obfuscated-code-pattern:commander@14.0.3",
-      "tarballSha256": "5849703c500e0f324eb01340d8bda1f9ec48fc37bb7be9712eb0dd52aad92f6c",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "commander",
@@ -2983,25 +2760,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "commander",
-      "version": "4.1.1",
-      "findingId": "obfuscated-code-pattern:commander@4.1.1",
-      "tarballSha256": "dd4047ca0bff110e2c381ba1b7c651c444c9cb52761dda4c39c30bef5734b7b3",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "confbox",
@@ -3018,9 +2779,9 @@
         "prepack"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "consola",
@@ -3036,9 +2797,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "cross-spawn",
@@ -3053,9 +2814,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "debug",
@@ -3071,9 +2832,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "deep-eql",
@@ -3084,9 +2845,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "deep-is",
@@ -3102,9 +2863,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "es-module-lexer",
@@ -3119,9 +2880,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "esbuild",
@@ -3141,9 +2902,9 @@
         "process-env-network-exfil"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "esbuild",
@@ -3163,9 +2924,9 @@
         "process-env-network-exfil"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "esbuild",
@@ -3186,9 +2947,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "escape-string-regexp",
@@ -3199,9 +2960,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "eslint-scope",
@@ -3217,9 +2978,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "eslint-visitor-keys",
@@ -3235,9 +2996,9 @@
         "prepare"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "eslint-visitor-keys",
@@ -3250,9 +3011,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "eslint",
@@ -3267,9 +3028,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "eslint",
@@ -3285,9 +3046,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "espree",
@@ -3303,9 +3064,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "esquery",
@@ -3325,9 +3086,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "esrecurse",
@@ -3342,9 +3103,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "estraverse",
@@ -3358,9 +3119,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "estree-walker",
@@ -3378,9 +3139,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "esutils",
@@ -3400,9 +3161,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "expect-type",
@@ -3418,9 +3179,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "fast-deep-equal",
@@ -3436,9 +3197,9 @@
         "prepublish"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "fast-glob",
@@ -3454,27 +3215,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "fast-glob",
-      "version": "3.3.3",
-      "findingId": "manifest-metadata-change:fast-glob@3.3.3",
-      "tarballSha256": "5571ed1750bd1e77a0e4b5fea6e9afb3f2eb390a9576358c9aaacd04d3f60de8",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "fast-json-stable-stringify",
@@ -3490,9 +3233,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "fast-levenshtein",
@@ -3510,9 +3253,9 @@
         "prepublish"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "fastq",
@@ -3528,9 +3271,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "fdir",
@@ -3554,9 +3297,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "file-entry-cache",
@@ -3573,9 +3316,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "fill-range",
@@ -3591,9 +3334,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "find-up",
@@ -3605,9 +3348,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "fix-dts-default-cjs-exports",
@@ -3622,9 +3365,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "flat-cache",
@@ -3643,9 +3386,9 @@
         "patch release"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "flatted",
@@ -3665,9 +3408,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "fs-minipass",
@@ -3679,9 +3422,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "fsevents",
@@ -3699,9 +3442,9 @@
         "suspicious-binary"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "glob-parent",
@@ -3712,9 +3455,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "glob-parent",
@@ -3726,9 +3469,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "glob",
@@ -3753,9 +3496,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "hosted-git-info",
@@ -3770,9 +3513,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "http-cache-semantics",
@@ -3785,9 +3528,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "http-proxy-agent",
@@ -3801,9 +3544,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "https-proxy-agent",
@@ -3818,9 +3561,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "iconv-lite",
@@ -3835,9 +3578,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "ignore",
@@ -3856,9 +3599,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "ignore",
@@ -3878,9 +3621,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "imurmurhash",
@@ -3894,9 +3637,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "ip-address",
@@ -3920,9 +3663,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "is-extglob",
@@ -3933,9 +3676,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "is-glob",
@@ -3950,9 +3693,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "is-number",
@@ -3969,9 +3712,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "isexe",
@@ -3990,9 +3733,9 @@
         "postpublish"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "joycon",
@@ -4007,9 +3750,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "js-tokens",
@@ -4020,9 +3763,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "json-buffer",
@@ -4036,9 +3779,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "json-schema-traverse",
@@ -4052,9 +3795,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "json-stable-stringify-without-jsonify",
@@ -4069,9 +3812,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "jsonparse",
@@ -4085,9 +3828,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "keyv",
@@ -4101,9 +3844,9 @@
         "prepare"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "levn",
@@ -4117,9 +3860,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "lilconfig",
@@ -4132,9 +3875,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "lines-and-columns",
@@ -4148,9 +3891,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "load-tsconfig",
@@ -4167,9 +3910,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "locate-path",
@@ -4181,9 +3924,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "loupe",
@@ -4196,15 +3939,15 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "lru-cache",
-      "version": "11.4.0",
-      "findingId": "lifecycle-script:lru-cache@11.4.0",
-      "tarballSha256": "4186336adb1fd4a994d7fa8d6813112fd9e8a15a71d641b2b831f8aa7d18173d",
+      "version": "11.5.0",
+      "findingId": "lifecycle-script:lru-cache@11.5.0",
+      "tarballSha256": "bd8b25f9b8c32f7702fef6fc48508fe6247d318907204b94d567bffea7ede39e",
       "matchedSignals": [
         "install-downloader-pattern",
         "lifecycle-script",
@@ -4218,9 +3961,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "magic-string",
@@ -4237,9 +3980,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "make-fetch-happen",
@@ -4258,9 +4001,9 @@
         "patch release"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "merge2",
@@ -4274,9 +4017,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "micromatch",
@@ -4288,9 +4031,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "minimatch",
@@ -4313,9 +4056,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "minipass-collect",
@@ -4331,9 +4074,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "minipass-fetch",
@@ -4354,9 +4097,9 @@
         "process-env-network-exfil"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "minipass-flush",
@@ -4371,9 +4114,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "minipass-pipeline",
@@ -4387,9 +4130,9 @@
         "postpublish"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "minipass-sized",
@@ -4409,9 +4152,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "minipass",
@@ -4425,9 +4168,9 @@
         "postpublish"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "minipass",
@@ -4446,9 +4189,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "minizlib",
@@ -4467,9 +4210,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "mlly",
@@ -4485,9 +4228,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "ms",
@@ -4507,9 +4250,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "mz",
@@ -4523,9 +4266,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "nanoid",
@@ -4537,9 +4280,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "natural-compare",
@@ -4559,9 +4302,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "negotiator",
@@ -4576,9 +4319,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "npm-package-arg",
@@ -4590,9 +4333,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "npm-registry-fetch",
@@ -4608,27 +4351,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "npm-registry-fetch",
-      "version": "19.1.1",
-      "findingId": "manifest-metadata-change:npm-registry-fetch@19.1.1",
-      "tarballSha256": "8425c064fcdf3165cbef24689b7f54307f4fee71cb1635de289a85281581a6fe",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "install-downloader-pattern",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "object-assign",
@@ -4647,9 +4372,9 @@
         "patch release"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "on-exit-leak-free",
@@ -4664,9 +4389,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "optionator",
@@ -4685,9 +4410,9 @@
         "patch release"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "p-limit",
@@ -4703,9 +4428,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "p-locate",
@@ -4717,9 +4442,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "p-map",
@@ -4732,9 +4457,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "path-exists",
@@ -4748,9 +4473,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "path-key",
@@ -4761,9 +4486,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "path-scurry",
@@ -4782,9 +4507,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "pathe",
@@ -4800,9 +4525,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "pathval",
@@ -4823,9 +4548,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "picocolors",
@@ -4841,9 +4566,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "picocolors",
@@ -4859,27 +4584,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "picocolors",
-      "version": "1.1.1",
-      "findingId": "manifest-metadata-change:picocolors@1.1.1",
-      "tarballSha256": "d3aedb2807967b7eb37fd11b03b7e3701e725af79c650d0812ff7213f8f882d9",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "picomatch",
@@ -4891,9 +4598,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "picomatch",
@@ -4905,9 +4612,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "pino-abstract-transport",
@@ -4928,9 +4635,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "pino-std-serializers",
@@ -4952,9 +4659,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "pino",
@@ -4974,31 +4681,9 @@
         "suspicious-script-file"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "pino",
-      "version": "10.3.1",
-      "findingId": "lifecycle-script:pino@10.3.1",
-      "tarballSha256": "f570202f76745e817d96077bda2243a1420dcf543aea5d0abb1591252e6b06af",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "install-downloader-pattern",
-        "lifecycle-script",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "prepublishOnly",
-        "source-repository-changed",
-        "suspicious-script-file"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "pirates",
@@ -5011,9 +4696,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "pkg-types",
@@ -5027,9 +4712,9 @@
         "prepack"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "postcss-load-config",
@@ -5042,27 +4727,28 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "postcss",
-      "version": "8.5.14",
-      "findingId": "manifest-metadata-change:postcss@8.5.14",
-      "tarballSha256": "315ded76ae7360e2549eb41cd3e6f757e11022328bcebb0cab860614817164fa",
+      "version": "8.5.15",
+      "findingId": "manifest-metadata-change:postcss@8.5.15",
+      "tarballSha256": "f674b1612cb8fb65b2328d35ba33fecd6fd85edd65ac8d72eac2ca86dcfb2056",
       "matchedSignals": [
         "frontend-runtime-obfuscated-payload",
         "manifest-metadata-change",
         "new-package-name-ci",
+        "new-release",
         "obfuscated browser payload",
         "obfuscated-code-pattern",
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "prelude-ls",
@@ -5076,9 +4762,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "prettier",
@@ -5098,31 +4784,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "prettier",
-      "version": "3.8.3",
-      "findingId": "manifest-metadata-change:prettier@3.8.3",
-      "tarballSha256": "c8a850e71b7366f1bac1885e05b2f929d47168009f3b6914413902ca8b980fde",
-      "matchedSignals": [
-        "child-process-network-exfil",
-        "credential-harvesting-pattern",
-        "frontend-runtime-obfuscated-payload",
-        "install-downloader-pattern",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "process-env-network-exfil",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "proc-log",
@@ -5137,9 +4801,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "process-warning",
@@ -5158,9 +4822,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "punycode",
@@ -5179,9 +4843,9 @@
         "patch release"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "queue-microtask",
@@ -5193,9 +4857,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "quick-format-unescaped",
@@ -5210,9 +4874,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "readdirp",
@@ -5224,9 +4888,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "real-require",
@@ -5246,9 +4910,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "real-require",
@@ -5266,9 +4930,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "resolve-from",
@@ -5282,9 +4946,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "reusify",
@@ -5305,9 +4969,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "rollup",
@@ -5331,9 +4995,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "run-parallel",
@@ -5352,9 +5016,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "safe-stable-stringify",
@@ -5367,9 +5031,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "safer-buffer",
@@ -5384,9 +5048,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "semver",
@@ -5399,9 +5063,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "semver",
@@ -5414,24 +5078,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "semver",
-      "version": "7.8.0",
-      "findingId": "manifest-metadata-change:semver@7.8.0",
-      "tarballSha256": "f4f00c32a88c3c33424e5759590c29c2ed599eb5125cc0df4f2d8c6cfdd6fc04",
-      "matchedSignals": [
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "shebang-command",
@@ -5443,9 +5092,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "shebang-regex",
@@ -5460,9 +5109,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "siginfo",
@@ -5477,9 +5126,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "smart-buffer",
@@ -5500,9 +5149,9 @@
         "prepublish"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "socks-proxy-agent",
@@ -5518,9 +5167,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "socks",
@@ -5543,9 +5192,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "sonic-boom",
@@ -5560,9 +5209,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "source-map-js",
@@ -5578,9 +5227,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "source-map",
@@ -5595,9 +5244,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "split2",
@@ -5612,9 +5261,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "ssri",
@@ -5633,9 +5282,9 @@
         "patch release"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "stackback",
@@ -5654,9 +5303,9 @@
         "patch release"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "std-env",
@@ -5670,9 +5319,9 @@
         "prepack"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "strip-literal",
@@ -5689,9 +5338,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "sucrase",
@@ -5713,9 +5362,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tar",
@@ -5736,32 +5385,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "tar",
-      "version": "7.5.15",
-      "findingId": "lifecycle-script:tar@7.5.15",
-      "tarballSha256": "865eb48c9b4cd56d931d0c86663f06ef61841bc42f56b1ef367afb114d65881c",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "lifecycle-script",
-        "lifecycle-shell-interpreter",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "prepare",
-        "prepublishOnly",
-        "shell interpreter invocation",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "thenify-all",
@@ -5775,9 +5401,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "thenify",
@@ -5792,9 +5418,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "thread-stream",
@@ -5812,9 +5438,9 @@
         "suspicious-script-file"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tinybench",
@@ -5826,9 +5452,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tinyexec",
@@ -5846,9 +5472,9 @@
         "prepare"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tinyglobby",
@@ -5861,9 +5487,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tinypool",
@@ -5877,9 +5503,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tinyrainbow",
@@ -5890,9 +5516,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tinyspy",
@@ -5908,9 +5534,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "to-regex-range",
@@ -5921,9 +5547,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tree-kill",
@@ -5937,9 +5563,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "ts-api-utils",
@@ -5961,9 +5587,9 @@
         "prepare"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "ts-interface-checker",
@@ -5978,9 +5604,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tsup",
@@ -5996,27 +5622,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "tsup",
-      "version": "8.5.1",
-      "findingId": "manifest-metadata-change:tsup@8.5.1",
-      "tarballSha256": "5fdbb1ba0167d71430f260cbaaa4cc92bbf1a3914844daa3fd99eb9a47c82ba9",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tsx",
@@ -6031,28 +5639,26 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "tsx",
-      "version": "4.22.2",
-      "findingId": "manifest-metadata-change:tsx@4.22.2",
-      "tarballSha256": "8bc877f176b211b97202d4d915b2ec462173c9ca8a6095c9530e6d2e54905c32",
+      "version": "4.22.1",
+      "findingId": "new-release:tsx@4.22.1",
+      "tarballSha256": "0d9e33c4e988cbd9831ed9f6cef9af24cdbd51ab6df8fd853a7e8552db598339",
       "matchedSignals": [
         "frontend-runtime-obfuscated-payload",
-        "manifest-metadata-change",
         "new-package-name-ci",
         "new-release",
         "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "source-repository-changed"
+        "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "type-check",
@@ -6067,9 +5673,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "typescript-eslint",
@@ -6084,66 +5690,31 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
-      "package": "typescript-eslint",
-      "version": "8.59.5-alpha.1",
-      "findingId": "manifest-metadata-change:typescript-eslint@8.59.5-alpha.1",
-      "tarballSha256": "1a1b020f8df9752995eaa7b1a48c400f87b2f8068a5f12a4265f48a4a0e55528",
+      "package": "typescript",
+      "version": "6.0.3",
+      "findingId": "manifest-metadata-change:typescript@6.0.3",
+      "tarballSha256": "33cd0ee1beaa8c9e9d15a9da836c62ddea4c34a42d7c2d349dbc80d94165d22a",
       "matchedSignals": [
+        "child-process-network-exfil",
         "frontend-runtime-obfuscated-payload",
+        "install-downloader-pattern",
+        "invisible-unicode-source",
+        "large-javascript-payload",
         "manifest-metadata-change",
         "new-package-name-ci",
-        "new-release",
         "obfuscated browser payload",
         "obfuscated-code-pattern",
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "typescript",
-      "version": "5.9.3",
-      "findingId": "large-javascript-payload:typescript@5.9.3",
-      "tarballSha256": "10e108c9cf7d5f2879053dff18515fb405abf2ccef63eaaf017d9c571687a1d3",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "install-downloader-pattern",
-        "invisible-unicode-source",
-        "large-javascript-payload",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "typescript",
-      "version": "5.9.3",
-      "findingId": "large-javascript-payload:typescript@5.9.3",
-      "tarballSha256": "10e108c9cf7d5f2879053dff18515fb405abf2ccef63eaaf017d9c571687a1d3",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "install-downloader-pattern",
-        "invisible-unicode-source",
-        "large-javascript-payload",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "ufo",
@@ -6161,9 +5732,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "undici-types",
@@ -6175,9 +5746,9 @@
         "new-package-name-ci"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "uri-js",
@@ -6192,9 +5763,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "validate-npm-package-name",
@@ -6209,9 +5780,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "vite-node",
@@ -6225,9 +5796,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "vite",
@@ -6246,9 +5817,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "vite",
@@ -6266,9 +5837,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "vitest",
@@ -6289,32 +5860,9 @@
         "process-env-network-exfil"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "vitest",
-      "version": "3.2.4",
-      "findingId": "manifest-metadata-change:vitest@3.2.4",
-      "tarballSha256": "156342494358f193bcd24a94b2f947b0d133bd127bf97486d371d3d097073dcd",
-      "matchedSignals": [
-        "WebSocket interception",
-        "child-process-network-exfil",
-        "credential-harvesting-pattern",
-        "frontend-runtime-obfuscated-payload",
-        "frontend-runtime-websocket-interception",
-        "install-downloader-pattern",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "process-env-network-exfil"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "which",
@@ -6331,9 +5879,9 @@
         "prepublish"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "why-is-node-running",
@@ -6348,9 +5896,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "word-wrap",
@@ -6364,9 +5912,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "yallist",
@@ -6382,9 +5930,9 @@
         "postpublish"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "yallist",
@@ -6403,9 +5951,9 @@
         "prepublishOnly"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "yaml",
@@ -6425,31 +5973,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "yaml",
-      "version": "2.9.0",
-      "findingId": "lifecycle-script:yaml@2.9.0",
-      "tarballSha256": "008fa204cb1ba700e0272ba045abbf09a6ffe63456e8146ba97cac6c2ad1ef91",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "lifecycle-package-manager-recursion",
-        "lifecycle-script",
-        "manifest-metadata-change",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern",
-        "package manager recursion",
-        "prepublishOnly",
-        "source-repository-changed"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "yocto-queue",
@@ -6462,9 +5988,9 @@
         "source-repository-changed"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     },
     {
       "package": "zod",
@@ -6479,26 +6005,9 @@
         "obfuscated-code-pattern"
       ],
       "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
-    },
-    {
-      "package": "zod",
-      "version": "3.26.0-canary.20250708T225111",
-      "findingId": "obfuscated-code-pattern:zod@3.26.0-canary.20250708T225111",
-      "tarballSha256": "32bc1011b5a91e6273e05ff89ca4efc322aff44c1ec2e0ec173a8882e8712b1a",
-      "matchedSignals": [
-        "frontend-runtime-obfuscated-payload",
-        "invisible-unicode-source",
-        "new-package-name-ci",
-        "obfuscated browser payload",
-        "obfuscated-code-pattern"
-      ],
-      "reason": "BETA-2026 reviewed current dependency artifact",
-      "reviewedAt": "2026-05-18T19:14:24.662Z",
-      "reviewedBy": "blood",
-      "expiresAt": "2026-06-17T19:14:24.662Z"
+      "reviewedAt": "2026-05-20T01:14:53.556Z",
+      "reviewedBy": "root",
+      "expiresAt": "2026-06-19T01:14:53.556Z"
     }
   ]
 }

@@ -90,7 +90,7 @@ export class NpmRegistryClient implements RegistryClient {
     }
     if (range && metadata.versions[range]) return range;
     const versions = Object.keys(metadata.versions).filter((version) => semver.valid(version));
-    const resolved = semver.maxSatisfying(versions, range ?? '*', { includePrerelease: true });
+    const resolved = semver.maxSatisfying(versions, range ?? '*');
     if (!resolved) throw new Error(`Unable to resolve ${name}@${range ?? 'latest'}`);
     return resolved;
   }

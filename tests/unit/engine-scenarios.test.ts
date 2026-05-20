@@ -189,6 +189,61 @@ describe('engine scanner scenarios', () => {
     expect(metadataCalls).toEqual(['direct']);
   });
 
+  test('prefers lockfile resolved versions over floating manifest ranges in project scans', async () => {
+    const cwd = await mkdtemp(join(tmpdir(), 'npm-gate-unit-lockfile-preferred-'));
+    await writeRootManifest(cwd, { direct: '^1.0.0' });
+    await writeFile(
+      join(cwd, 'pnpm-lock.yaml'),
+      [
+        "lockfileVersion: '9.0'",
+        'packages:',
+        '  direct@1.0.0:',
+        '    resolution: {integrity: sha512-fixture}'
+      ].join('\n')
+    );
+    const resolvedRanges: Array<string | undefined> = [];
+    const registry: RegistryClient = {
+      async getPackageMetadata(name: string) {
+        return {
+          name,
+          versions: {
+            '1.0.0': {
+              name,
+              version: '1.0.0',
+              repository: { type: 'git', url: 'https://example.test/direct.git' }
+            },
+            '1.1.0': {
+              name,
+              version: '1.1.0',
+              repository: { type: 'git', url: 'https://example.test/direct.git' }
+            }
+          },
+          time: {
+            '1.0.0': '2026-01-02T00:00:00.000Z',
+            '1.1.0': '2026-01-03T00:00:00.000Z'
+          },
+          'dist-tags': { latest: '1.1.0' }
+        };
+      },
+      async resolveVersion(_name: string, range: string | undefined) {
+        resolvedRanges.push(range);
+        return range === '1.0.0' ? '1.0.0' : '1.1.0';
+      }
+    };
+
+    const report = await scanProject({
+      cwd,
+      registry,
+      env: { NPM_GATE_MODE: 'warn' },
+      now: new Date('2026-05-14T00:00:00.000Z')
+    });
+
+    expect(report.findings.map((finding) => `${finding.package}@${finding.version}`)).toEqual([
+      'direct@1.0.0'
+    ]);
+    expect(resolvedRanges).toEqual([]);
+  });
+
   test('evaluates local directories and local tarballs without registry lookups', async () => {
     const cwd = await mkdtemp(join(tmpdir(), 'npm-gate-unit-local-'));
     const cleanDir = await writePackage(cwd, 'dir-src', {

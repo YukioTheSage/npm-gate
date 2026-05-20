@@ -165,6 +165,25 @@ describe('npm registry client', () => {
     );
   });
 
+  test('does not resolve prerelease versions from ordinary semver ranges', async () => {
+    mocks.registryFetchJson.mockResolvedValue(
+      metadata({
+        versions: {
+          '1.0.0': { name: 'fixture', version: '1.0.0' },
+          '1.2.0': { name: 'fixture', version: '1.2.0' },
+          '1.3.0-alpha.1': { name: 'fixture', version: '1.3.0-alpha.1' }
+        },
+        'dist-tags': { latest: '1.2.0' }
+      })
+    );
+    const client = new NpmRegistryClient({ cwd: workspaceCwd });
+
+    await expect(client.resolveVersion('fixture', '^1.0.0')).resolves.toBe('1.2.0');
+    await expect(client.resolveVersion('fixture', '1.3.0-alpha.1')).resolves.toBe(
+      '1.3.0-alpha.1'
+    );
+  });
+
   test('accepts only configured or npmjs registry tarball URLs', () => {
     const client = new NpmRegistryClient({
       cwd: workspaceCwd,

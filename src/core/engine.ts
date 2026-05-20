@@ -1,5 +1,6 @@
 import { join } from 'node:path';
 import { readFile } from 'node:fs/promises';
+import semver from 'semver';
 import type {
   AdvisoryInput,
   IntelligenceClient,
@@ -280,10 +281,10 @@ async function projectCandidates(cwd: string): Promise<PackageCandidate[]> {
   const manifestPath = join(cwd, 'package.json');
   const dependencyFiles = new Set(await discoverDependencyFiles(cwd));
   const candidates: PackageCandidate[] = [];
-  const manifestPackageNames = new Set<string>();
+  const manifestCandidates: PackageCandidate[] = [];
   if (dependencyFiles.has('package.json') && (await pathExists(manifestPath))) {
     const manifest = await readPackageManifest(manifestPath);
-    const manifestCandidates = collectManifestDependencies(manifest).map((dependency) => {
+    manifestCandidates.push(...collectManifestDependencies(manifest).map((dependency) => {
       const parsed = parsePackageRef(dependency.spec);
       return {
         name: dependency.name,
@@ -293,13 +294,29 @@ async function projectCandidates(cwd: string): Promise<PackageCandidate[]> {
         source: 'package.json',
         sourceType: parsed.sourceType
       };
-    });
-    manifestCandidates.forEach((candidate) => manifestPackageNames.add(candidate.name));
-    candidates.push(...manifestCandidates);
+    }));
   }
-  for (const candidate of await scanLockfiles(cwd)) {
-    if (manifestPackageNames.size > 0 && !manifestPackageNames.has(candidate.name)) continue;
-    candidates.push(candidate);
+
+  const lockfileCandidates = await scanLockfiles(cwd);
+  if (manifestCandidates.length === 0) {
+    candidates.push(...lockfileCandidates);
+  } else {
+    for (const manifestCandidate of manifestCandidates) {
+      const matchingLockfileCandidates =
+        manifestCandidate.sourceType === 'registry'
+          ? lockfileCandidates
+              .filter((candidate) => lockfileCandidateMatchesManifest(candidate, manifestCandidate))
+              .map((candidate) => ({
+                ...candidate,
+                requested: manifestCandidate.requested,
+                dependencyType: manifestCandidate.dependencyType,
+                sourceType: candidate.sourceType ?? 'registry'
+              }))
+          : [];
+      candidates.push(
+        ...(matchingLockfileCandidates.length > 0 ? matchingLockfileCandidates : [manifestCandidate])
+      );
+    }
   }
 
   const byName = new Map<string, PackageCandidate>();
@@ -308,6 +325,20 @@ async function projectCandidates(cwd: string): Promise<PackageCandidate[]> {
     if (!byName.has(key)) byName.set(key, candidate);
   }
   return [...byName.values()];
+}
+
+function lockfileCandidateMatchesManifest(
+  lockfileCandidate: PackageCandidate,
+  manifestCandidate: PackageCandidate
+): boolean {
+  if (lockfileCandidate.name !== manifestCandidate.name || !lockfileCandidate.version) {
+    return false;
+  }
+  const spec = manifestCandidate.spec ?? manifestCandidate.requested;
+  if (!spec || spec === 'latest') return true;
+  if (lockfileCandidate.version === spec) return true;
+  if (!semver.valid(lockfileCandidate.version) || !semver.validRange(spec)) return false;
+  return semver.satisfies(lockfileCandidate.version, spec);
 }
 
 function nameConfusionSignal(

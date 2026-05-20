@@ -12,6 +12,32 @@ const checks = [
   ['pnpm', ['smoke:pack']]
 ];
 
+const releaseAuditEnvBlocklist = [
+  /^CI$/i,
+  /^GITHUB_ACTIONS$/i,
+  /^GITHUB_TOKEN$/i,
+  /^GITHUB_.*TOKEN$/i,
+  /^GH_TOKEN$/i,
+  /^NPM_TOKEN$/i,
+  /^NODE_AUTH_TOKEN$/i,
+  /^CI_JOB_TOKEN$/i,
+  /^SSH_AUTH_SOCK$/i,
+  /^AWS_ACCESS_KEY_ID$/i,
+  /^AWS_SECRET_ACCESS_KEY$/i,
+  /^GOOGLE_APPLICATION_CREDENTIALS$/i,
+  /^AZURE_CLIENT_SECRET$/i
+];
+
+function createReleaseAuditEnv(env) {
+  const sanitized = { ...env };
+  for (const key of Object.keys(sanitized)) {
+    if (releaseAuditEnvBlocklist.some((pattern) => pattern.test(key))) {
+      delete sanitized[key];
+    }
+  }
+  return sanitized;
+}
+
 function commandText(command, args) {
   return [command, ...args].join(' ');
 }
@@ -20,7 +46,7 @@ function run(command, args, options = {}) {
   return new Promise((resolve, reject) => {
     const child = spawn(command, args, {
       cwd: process.cwd(),
-      env: process.env,
+      env: options.env ?? process.env,
       shell: process.platform === 'win32',
       stdio: options.stdout ? ['ignore', 'pipe', 'inherit'] : 'inherit'
     });
@@ -57,7 +83,7 @@ try {
       '--audit-timeout-ms',
       process.env.NPM_GATE_AUDIT_TIMEOUT_MS ?? '300000'
     ],
-    { stdout: report }
+    { stdout: report, env: createReleaseAuditEnv(process.env) }
   );
 } finally {
   report.end();

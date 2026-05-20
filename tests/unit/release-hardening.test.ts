@@ -57,4 +57,16 @@ describe('published dependency tree verification', () => {
     expect(script).toContain("'--json'");
     expect(script).toContain("mkdtemp(join(tmpdir(), 'npm-gate-beta-release-'))");
   });
+
+  test('declares sanitized environment for the release audit subprocess', async () => {
+    const script = await readFile(
+      join(process.cwd(), 'scripts', 'beta-release-verify.mjs'),
+      'utf8'
+    );
+
+    expect(script).toContain('createReleaseAuditEnv');
+    expect(script).toContain('GITHUB_ACTIONS');
+    expect(script).toContain('SSH_AUTH_SOCK');
+    expect(script).toContain('env: createReleaseAuditEnv(process.env)');
+  });
 });

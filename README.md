@@ -74,17 +74,17 @@ alias npmci="npm-gate ci"
 
 By default, local mode uses balanced policy, allows warnings, and blocks high-confidence execution risk. Use `--policy-mode strict` or `--strict` to convert warnings and manual-review findings into failed gates. Use `--no-execute` or `--dry-run` to prevent npm delegation.
 
-`install` and `add` delegate to `pnpm` when `pnpm-lock.yaml` exists, otherwise `npm`. Override with `--package-manager npm|pnpm` or `NPM_GATE_PACKAGE_MANAGER=npm|pnpm`. `--sandbox-plan` prints the static, non-executing analysis plan and never delegates to a package manager. `--sandbox-execute` delegates only after policy allows, with publish tokens, GitHub tokens, cloud credentials, and SSH agent variables removed; it uses an isolated temporary home and appends `--ignore-scripts`.
+`install` and `add` delegate to `pnpm` when `pnpm-lock.yaml` exists, otherwise `npm`. Override with `--package-manager npm|pnpm` or `NPM_GATE_PACKAGE_MANAGER=npm|pnpm`. In active enforcement modes, `--sandbox-plan` prints the static, non-executing analysis plan and does not delegate to a package manager. `--sandbox-execute` delegates only after policy allows, with publish tokens, GitHub tokens, cloud credentials, and SSH agent variables removed; it uses an isolated temporary home and appends `--ignore-scripts`.
 
 ## Policy Modes
 
 - `balanced`: local developer default. Blocks obvious install-time execution risk and reports lower-confidence risk as warnings or manual review.
 - `strict`: CI and production default. Blocks high-confidence risk, fails warning and manual-review findings at exit, inspects transitive dependencies when configured, and treats unsafe CI trust boundaries as release blockers.
-- `emergency`: incident-response mode. Blocks every non-info signal unless a narrow script allowlist entry matches, consumes only local emergency denylist config, rescans lockfiles, and prints credential-rotation plus CI-cleanup checklists.
+- `emergency`: incident-response mode. Blocks every non-info signal unless a narrow script allowlist entry matches, applies local emergency denylist entries, rescans lockfiles, and prints credential-rotation plus CI-cleanup checklists.
 
 `NPM_GATE_POLICY_MODE=balanced|strict|emergency` overrides config. `npm-gate ci`, `NPM_GATE_MODE=ci`, `profile: "production"`, and `--production` select strict behavior unless explicitly overridden.
 
-Runtime mode is separate from policy mode. `NPM_GATE_MODE=warn` is the default, `block` turns warning decisions into block decisions, `ci` enables CI semantics, and `off` disables enforcement; for `install` and `add`, `off` delegates directly unless `--dry-run` or `--no-execute` is set. `off` is rejected in CI or release contexts such as `CI=true`, `GITHUB_ACTIONS=true`, or `NPM_GATE_RELEASE=true`.
+Runtime mode is separate from policy mode. `NPM_GATE_MODE=warn` is the default, `block` turns warning decisions into block decisions, `ci` enables CI semantics, and `off` disables enforcement; for `install` and `add`, `off` delegates directly unless `--dry-run`, `--no-execute`, or `--sandbox-execute` is set. `off` is rejected in CI or release contexts such as `CI=true`, `GITHUB_ACTIONS=true`, or `NPM_GATE_RELEASE=true`.
 
 ## Direct Source Installs
 
@@ -97,7 +97,7 @@ npm-gate install link:./pkg --dry-run
 npm-gate install https://registry.npmjs.org/pkg/-/pkg-1.0.0.tgz --dry-run --json
 ```
 
-Local directories are checked by reading their `package.json`. Local and configured-registry tarballs are streamed through safe tar path validation, hashed, and inspected for `package/package.json` and suspicious filenames. Clean inspected sources install normally. Warnings install in local mode, but block with `--strict` or `NPM_GATE_MODE=block`. Block findings never delegate to npm.
+Local directories are checked by reading their `package.json`. Local and configured-registry tarballs are streamed through safe tar path validation, hashed, and inspected for `package/package.json` and suspicious filenames. Clean inspected sources install normally. Warning and manual-review findings install in local mode, but fail the gate with `--strict` or strict policy mode; warning findings also fail with `NPM_GATE_MODE=block`. Block findings never delegate to npm.
 
 Direct remote tarball URLs are inspected only when they belong to the configured npm registry or `registry.npmjs.org`; arbitrary remote hosts are blocked. Direct Git and GitHub specs are not cloned; they warn locally and block under `--strict`, `NPM_GATE_MODE=ci`, or `NPM_GATE_MODE=block`.
 
@@ -115,7 +115,7 @@ When `.npm-gate/release-baseline.json` exists, `ci --release-audit` auto-loads i
 - run: node dist/index.js ci --release-audit --json --progress
   env:
     NPM_GATE_MODE: ci
-    NPM_GATE_AUDIT_TIMEOUT_MS: "300000"
+    NPM_GATE_AUDIT_TIMEOUT_MS: '300000'
 ```
 
 For one-off CI usage before adding `npm-gate` as a project dependency, pin an approved
@@ -202,7 +202,7 @@ JSON is supported. YAML config is intentionally not enabled in this minimal depe
 
 ## Policy Example
 
-The default policy warns on unknown packages, suspicious static tarball content, missing registry signature data when available, dependency deltas, and lower-confidence frontend runtime risk. When configured with `protectedPackageNames` or high-impact package rules, it also evaluates name-confusion, required provenance, and trusted-publishing expectations. It blocks known malicious advisories, high-risk lifecycle execution, downloader scripts, obfuscated install payloads, strict-mode Git dependencies, CI-only new package names, unapproved lockfile hosts, registry tarball integrity mismatches, dangerous workflow trust boundaries, CI or production credential-harvesting and install-downloader patterns, emergency denylist hits, project source CDN `latest` findings in strict gates, strict-release patch dependency additions, new binary or shell artifacts, obfuscated tarball code, invisible Unicode source controls, unsupported remote tarballs, and scores above the configured block threshold.
+The default policy warns on unknown packages, suspicious static tarball content, missing registry signature data when available, dependency deltas, and lower-confidence frontend runtime risk. When configured with `protectedPackageNames` or high-impact package rules, it also evaluates name-confusion, required provenance, and trusted-publishing expectations. It blocks known malicious advisories, high-risk lifecycle execution, downloader scripts, obfuscated install payloads, strict-mode Git dependencies, CI-only new package names, unapproved lockfile hosts, registry tarball integrity mismatches, dangerous workflow trust boundaries, CI or production credential-harvesting and install-downloader patterns, emergency denylist hits, unsupported remote tarballs, and scores above the configured block threshold. Strict, production, CI, and emergency gates also block project source CDN `latest` findings, strict-release patch dependency additions, new binary or shell artifacts, obfuscated tarball code, and invisible Unicode source controls.
 
 Provenance and trusted publishing are publish-path signals only. They never suppress lifecycle-script, artifact-diff, dependency-delta, typosquat, frontend runtime, or CI trust-boundary findings.
 
@@ -212,7 +212,7 @@ Signed incident feeds are also opt-in. A signed feed is verified before its advi
 
 When registry tarball inspection is enabled, npm-gate compares the current tarball with the nearest previous version when registry metadata provides a previous tarball. This detects binary additions, suspicious file additions, package size and file-count spikes, and manifest-only changes that do not appear in source metadata. If a previous tarball URL exists but cannot be inspected, npm-gate reports a manual-review artifact-diff signal.
 
-Optional source verification can check configured GitHub repository tags and commits for selected packages. When a source ref is configured, npm-gate also compares the published package manifest with the configured source `package.json` path, defaulting to `package.json`. If tarball inspection produced a `package/package.json`, that inspected tarball manifest is used for the comparison; registry metadata is only the fallback. It is disabled by default and only runs for configured `sourceVerification.rules`. Required source verification failures block under strict and emergency policy.
+Optional source verification can check configured GitHub repository tags and commits for selected packages. When a source ref is configured, npm-gate also compares the published package manifest with the configured source `package.json` path, defaulting to `package.json`. If tarball inspection produced a `package/package.json`, that inspected tarball manifest is used for the comparison; registry metadata is only the fallback. It is disabled by default and only runs for configured `sourceVerification.rules`. Required source verification failures are non-overridable and block strict, production, CI, and emergency gates.
 
 Project source files are also scanned for CDN `@latest` script references and external browser scripts without Subresource Integrity. This catches script-tag consumption that bypasses package-manager installation gates.
 
@@ -268,11 +268,11 @@ SARIF output keeps the existing rule/result shape and adds finding metadata such
 
 ## Limitations
 
-npm-gate uses deterministic static heuristics. It does not execute package code during analysis, does not perform live detonation, does not clone Git sources, does not fetch arbitrary remote tarball hosts, does not claim complete cryptographic provenance verification, and cannot catch all malicious code that activates only at runtime. Production policy inspects direct registry tarballs by default and keeps transitive dependency inspection bounded; `ci --release-audit` opts into exhaustive transitive tarball inspection for slower release and incident audits without running package code. Obfuscated runtime-only malware can still evade static rules. Provenance, signatures, legitimate maintainer identity, registry publish validity, signed incident feeds, and trusted publishing are treated as evidence, not as sufficient proof that a release pipeline was safe. Registry metadata, signatures, and provenance are reported as `unknown` or `unavailable` when the implemented registry path cannot verify them. Optional source verification uses GitHub metadata and configured source `package.json` files; optional OSV intelligence uses the OSV API when configured. `--sandbox-execute` reduces local install exposure by scrubbing common credential environment variables and adding `--ignore-scripts`, but it still delegates to a package manager and does not enforce network allowlisting or OS-level containment.
+npm-gate uses deterministic static heuristics. It does not execute package code during analysis, does not perform live detonation, does not clone Git sources, does not fetch arbitrary remote tarball hosts, does not claim complete cryptographic provenance verification, and cannot catch all malicious code that activates only at runtime. Production policy inspects direct registry tarballs by default and keeps transitive dependency inspection bounded; `ci --release-audit` enables deep transitive tarball inspection within configured dependency-closure and audit-time budgets for slower release and incident audits without running package code. Obfuscated runtime-only malware can still evade static rules. Provenance, signatures, legitimate maintainer identity, registry publish validity, signed incident feeds, and trusted publishing are treated as evidence, not as sufficient proof that a release pipeline was safe. Registry metadata gaps produce bounded review or block findings, while signatures and provenance are reported as `unknown` or `unavailable` when the implemented verification path cannot verify them. Optional source verification uses GitHub metadata and configured source `package.json` files; OSV intelligence uses the OSV API when OSV is configured as a required intelligence source or supplied through an injected intelligence client. `--sandbox-execute` reduces local install exposure by scrubbing common credential environment variables and adding `--ignore-scripts`, but it still delegates to a package manager and does not enforce network allowlisting or OS-level containment.
 
 ## Security Model
 
-The tool is defensive-only. By default it fetches npm registry metadata and registry tarballs needed for package analysis. When explicitly configured, it can also query OSV advisory data and GitHub source metadata or source `package.json` files for source verification. Local tarball and directory installs are inspected statically and never executed during analysis. Credential checks report categories only, such as npm token environment, GitHub token environment, cloud credential environment, SSH agent, `.npmrc` token category, CI secrets context, writable home, and sensitive local paths. Secret values are never printed. npm-gate does not access cloud metadata services and never runs lifecycle scripts during analysis.
+The tool is defensive-only. By default it fetches npm registry metadata for registry package analysis; registry tarballs are fetched for supported direct tarball sources or when tarball inspection is enabled by flags or policy profile. When explicitly configured, it can also query OSV advisory data and GitHub source metadata or source `package.json` files for source verification. Local tarball and directory installs are inspected statically and never executed during analysis. Credential checks report categories only, such as npm token environment, GitHub token environment, cloud credential environment, SSH agent, `.npmrc` token category, CI secrets context, writable home, and sensitive local paths. Secret values are never printed. npm-gate does not access cloud metadata services and never runs lifecycle scripts during analysis.
 
 ## Contributing
 

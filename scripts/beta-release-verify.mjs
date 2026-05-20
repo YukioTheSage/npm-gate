@@ -1,5 +1,5 @@
 import { createWriteStream } from 'node:fs';
-import { mkdtemp } from 'node:fs/promises';
+import { mkdtemp, readFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { spawn } from 'node:child_process';
@@ -15,17 +15,16 @@ const checks = [
 const releaseAuditEnvBlocklist = [
   /^CI$/i,
   /^GITHUB_ACTIONS$/i,
-  /^GITHUB_TOKEN$/i,
-  /^GITHUB_.*TOKEN$/i,
-  /^GH_TOKEN$/i,
-  /^NPM_TOKEN$/i,
-  /^NODE_AUTH_TOKEN$/i,
-  /^CI_JOB_TOKEN$/i,
   /^SSH_AUTH_SOCK$/i,
   /^AWS_ACCESS_KEY_ID$/i,
   /^AWS_SECRET_ACCESS_KEY$/i,
   /^GOOGLE_APPLICATION_CREDENTIALS$/i,
-  /^AZURE_CLIENT_SECRET$/i
+  /^AZURE_CLIENT_SECRET$/i,
+  /TOKEN/i,
+  /SECRET/i,
+  /CREDENTIAL/i,
+  /PASSWORD/i,
+  /AUTH/i
 ];
 
 function createReleaseAuditEnv(env) {
@@ -64,6 +63,35 @@ function run(command, args, options = {}) {
   });
 }
 
+function closeStream(stream) {
+  return new Promise((resolve) => {
+    stream.end(resolve);
+  });
+}
+
+async function printReleaseAuditFailureSummary(reportPath) {
+  try {
+    const report = JSON.parse(await readFile(reportPath, 'utf8'));
+    const activeBlocks = (report.findings ?? []).filter(
+      (finding) => finding.decision === 'block' && !finding.suppressed
+    );
+    process.stderr.write(
+      `Release audit active blockers: ${activeBlocks.length}; summary: ${JSON.stringify(
+        report.summary ?? {}
+      )}\n`
+    );
+    for (const finding of activeBlocks.slice(0, 10)) {
+      process.stderr.write(
+        `- ${finding.id} ${finding.package ?? ''}@${finding.version ?? 'unknown'}: ${(
+          finding.reasons ?? []
+        ).join(' | ')}\n`
+      );
+    }
+  } catch (error) {
+    process.stderr.write(`Unable to summarize release audit report: ${error.message}\n`);
+  }
+}
+
 for (const [command, args] of checks) {
   await run(command, args);
 }
@@ -72,6 +100,7 @@ const reportDir = await mkdtemp(join(tmpdir(), 'npm-gate-beta-release-'));
 const reportPath = join(reportDir, 'release-audit.json');
 const report = createWriteStream(reportPath);
 process.stderr.write(`Writing release audit report to ${reportPath}\n`);
+let releaseAuditError;
 try {
   await run(
     'node',
@@ -85,7 +114,13 @@ try {
     ],
     { stdout: report, env: createReleaseAuditEnv(process.env) }
   );
+} catch (error) {
+  releaseAuditError = error;
 } finally {
-  report.end();
+  await closeStream(report);
   process.stderr.write(`Release audit report written to ${reportPath}\n`);
+}
+if (releaseAuditError) {
+  await printReleaseAuditFailureSummary(reportPath);
+  throw releaseAuditError;
 }

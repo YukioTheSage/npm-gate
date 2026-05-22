@@ -48,7 +48,7 @@
     "semver": "^7.6.3",
     "tar": "^7.4.3",
     "yaml": "^2.9.0",
-    "zod": "^3.23.8"
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
